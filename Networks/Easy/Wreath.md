@@ -17,7 +17,8 @@ Learn how to pivot through a network by compromising a public facing web machine
 traffic to access other machines in Wreath's network.
 ```
 
-Room link: [https://tryhackme.com/room/wreath](https://tryhackme.com/room/wreath)
+Room link: [https://tryhackme.com/room/wreath](https://tryhackme.com/room/wreath)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

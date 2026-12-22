@@ -16,7 +16,8 @@ Description:
 Explore AD breaching including username enumeration, password spraying, coercion, and mitigations.
 ```
 
-Room link: [https://tryhackme.com/room/introductiontoactivedirectorybreaching](https://tryhackme.com/room/introductiontoactivedirectorybreaching)
+Room link: [https://tryhackme.com/room/introductiontoactivedirectorybreaching](https://tryhackme.com/room/introductiontoactivedirectorybreaching)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 This room covers various Active Directory enumeration techniques, their use cases as well as drawbacks.
 ```
 
-Room link: [https://tryhackme.com/room/adenumeration](https://tryhackme.com/room/adenumeration)
+Room link: [https://tryhackme.com/room/adenumeration](https://tryhackme.com/room/adenumeration)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

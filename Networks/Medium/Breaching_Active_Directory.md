@@ -17,7 +17,8 @@ This network covers techniques and tools that can be used to acquire that first 
 that can then be used to enumerate AD.
 ```
 
-Room link: [https://tryhackme.com/room/breachingad](https://tryhackme.com/room/breachingad)
+Room link: [https://tryhackme.com/room/breachingad](https://tryhackme.com/room/breachingad)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

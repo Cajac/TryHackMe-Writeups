@@ -16,7 +16,8 @@ Description:
 Examine how AD authentication works and the various protocols it uses.
 ```
 
-Room link: [https://tryhackme.com/room/introtoactivedirectoryauthentication](https://tryhackme.com/room/introtoactivedirectoryauthentication)
+Room link: [https://tryhackme.com/room/introtoactivedirectoryauthentication](https://tryhackme.com/room/introtoactivedirectoryauthentication)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 
