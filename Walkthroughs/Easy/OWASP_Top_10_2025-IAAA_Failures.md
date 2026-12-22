@@ -16,7 +16,8 @@ Description:
 Learn about A01, A07, and A09 in how they related to failures in the applied IAAA model.
 ```
 
-Room link: [https://tryhackme.com/room/owasptopten2025one](https://tryhackme.com/room/owasptopten2025one)
+Room link: [https://tryhackme.com/room/owasptopten2025one](https://tryhackme.com/room/owasptopten2025one)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

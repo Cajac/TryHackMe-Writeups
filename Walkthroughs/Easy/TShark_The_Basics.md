@@ -16,7 +16,8 @@ Description:
 Learn the basics of TShark and take your protocol and PCAP analysis skills a step further.
 ```
 
-Room link: [https://tryhackme.com/room/tsharkthebasics](https://tryhackme.com/room/tsharkthebasics)
+Room link: [https://tryhackme.com/room/tsharkthebasics](https://tryhackme.com/room/tsharkthebasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn to use CAPA to identify malicious capabilities.
 ```
 
-Room link: [https://tryhackme.com/room/capabasics](https://tryhackme.com/room/capabasics)
+Room link: [https://tryhackme.com/room/capabasics](https://tryhackme.com/room/capabasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

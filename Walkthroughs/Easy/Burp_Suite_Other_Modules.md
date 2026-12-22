@@ -16,7 +16,8 @@ Description:
 Take a dive into some of Burp Suite's lesser-known modules.
 ```
 
-Room link: [https://tryhackme.com/room/burpsuiteom](https://tryhackme.com/room/burpsuiteom)
+Room link: [https://tryhackme.com/room/burpsuiteom](https://tryhackme.com/room/burpsuiteom)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

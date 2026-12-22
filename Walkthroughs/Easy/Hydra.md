@@ -17,7 +17,8 @@ Learn about and use Hydra, a fast network logon cracker, to bruteforce and obtai
 a website's credentials.
 ```
 
-Room link: [https://tryhackme.com/room/hydra](https://tryhackme.com/room/hydra)
+Room link: [https://tryhackme.com/room/hydra](https://tryhackme.com/room/hydra)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

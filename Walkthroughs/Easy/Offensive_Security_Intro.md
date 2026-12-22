@@ -16,7 +16,8 @@ Description:
 Hack your first website (legally in a safe environment) and experience an ethical hacker's job.
 ```
 
-Room link: [https://tryhackme.com/room/offensivesecurityintro](https://tryhackme.com/room/offensivesecurityintro)
+Room link: [https://tryhackme.com/room/offensivesecurityintro](https://tryhackme.com/room/offensivesecurityintro)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

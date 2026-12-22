@@ -17,7 +17,8 @@ Learn how to find and exploit IDOR vulnerabilities in a web application giving y
 that you shouldn't have.
 ```
 
-Room link: [https://tryhackme.com/room/idor](https://tryhackme.com/room/idor)
+Room link: [https://tryhackme.com/room/idor](https://tryhackme.com/room/idor)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

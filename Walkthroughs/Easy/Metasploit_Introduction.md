@@ -16,7 +16,8 @@ Description:
 An introduction to the main components of the Metasploit Framework.
 ```
 
-Room link: [https://tryhackme.com/room/metasploitintro](https://tryhackme.com/room/metasploitintro)
+Room link: [https://tryhackme.com/room/metasploitintro](https://tryhackme.com/room/metasploitintro)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

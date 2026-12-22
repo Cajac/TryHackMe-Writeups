@@ -16,7 +16,8 @@ Description:
 Enumeration, fuzzing, and directory brute forcing using ffuf
 ```
 
-Room link: [https://tryhackme.com/room/ffuf](https://tryhackme.com/room/ffuf)
+Room link: [https://tryhackme.com/room/ffuf](https://tryhackme.com/room/ffuf)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

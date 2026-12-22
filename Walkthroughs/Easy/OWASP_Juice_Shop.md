@@ -17,7 +17,8 @@ This room uses the Juice Shop vulnerable web application to learn how to identif
 exploit common web application vulnerabilities.
 ```
 
-Room link: [https://tryhackme.com/room/owaspjuiceshop](https://tryhackme.com/room/owaspjuiceshop)
+Room link: [https://tryhackme.com/room/owaspjuiceshop](https://tryhackme.com/room/owaspjuiceshop)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

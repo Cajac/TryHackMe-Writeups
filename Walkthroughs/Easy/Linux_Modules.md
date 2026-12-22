@@ -16,7 +16,8 @@ Description:
 Learn linux modules in a fun way
 ```
 
-Room link: [https://tryhackme.com/room/linuxmodules](https://tryhackme.com/room/linuxmodules)
+Room link: [https://tryhackme.com/room/linuxmodules](https://tryhackme.com/room/linuxmodules)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

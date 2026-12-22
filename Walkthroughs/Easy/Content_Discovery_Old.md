@@ -16,7 +16,8 @@ Description:
 Learn the various ways of discovering hidden or private content on a webserver that could lead to new vulnerabilities.
 ```
 
-Room link: [https://tryhackme.com/room/contentdiscovery](https://tryhackme.com/room/contentdiscovery)
+Room link: [https://tryhackme.com/room/contentdiscovery](https://tryhackme.com/room/contentdiscovery)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

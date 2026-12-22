@@ -17,7 +17,8 @@ Introducing defensive security and related topics, such as Threat Intelligence,
 SOC, DFIR, Malware Analysis, and SIEM.
 ```
 
-Room link: [https://tryhackme.com/room/defensivesecurityintro](https://tryhackme.com/room/defensivesecurityintro)
+Room link: [https://tryhackme.com/room/defensivesecurityintro](https://tryhackme.com/room/defensivesecurityintro)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -17,7 +17,8 @@ Learn the fundamentals of logging, data sources, collection methods and principl
 into the log analysis world.
 ```
 
-Room link: [https://tryhackme.com/room/introtologs](https://tryhackme.com/room/introtologs)
+Room link: [https://tryhackme.com/room/introtologs](https://tryhackme.com/room/introtologs)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

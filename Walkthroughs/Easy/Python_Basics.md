@@ -17,7 +17,8 @@ Using a web-based code editor, learn the basics of Python and put your knowledge
 into practice by eventually coding a short Bitcoin investment project.
 ```
 
-Room link: [https://tryhackme.com/room/pythonbasics](https://tryhackme.com/room/pythonbasics)
+Room link: [https://tryhackme.com/room/pythonbasics](https://tryhackme.com/room/pythonbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

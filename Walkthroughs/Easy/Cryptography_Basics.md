@@ -16,7 +16,8 @@ Description:
 Learn the basics of cryptography and symmetric encryption.
 ```
 
-Room link: [https://tryhackme.com/room/cryptographybasics](https://tryhackme.com/room/cryptographybasics)
+Room link: [https://tryhackme.com/room/cryptographybasics](https://tryhackme.com/room/cryptographybasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

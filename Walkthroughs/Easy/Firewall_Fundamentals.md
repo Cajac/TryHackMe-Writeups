@@ -16,7 +16,8 @@ Description:
 Learn about firewalls and get hands-on with Windows and Linux built-in firewalls.
 ```
 
-Room link: [https://tryhackme.com/room/firewallfundamentals](https://tryhackme.com/room/firewallfundamentals)
+Room link: [https://tryhackme.com/room/firewallfundamentals](https://tryhackme.com/room/firewallfundamentals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

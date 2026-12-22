@@ -16,7 +16,8 @@ Description:
 Learn how to use Nmap to discover live hosts, find open ports, and detect service versions.
 ```
 
-Room link: [https://tryhackme.com/room/nmap](https://tryhackme.com/room/nmap)
+Room link: [https://tryhackme.com/room/nmap](https://tryhackme.com/room/nmap)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

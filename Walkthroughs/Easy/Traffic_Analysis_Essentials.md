@@ -16,7 +16,8 @@ Description:
 Learn Network Security and Traffic Analysis foundations and take a step into probing network anomalies.
 ```
 
-Room link: [https://tryhackme.com/room/trafficanalysisessentials](https://tryhackme.com/room/trafficanalysisessentials)
+Room link: [https://tryhackme.com/room/trafficanalysisessentials](https://tryhackme.com/room/trafficanalysisessentials)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Use Cyber Threat Intelligence knowledge and skills to identify a threat based on a report.
 ```
 
-Room link: [https://tryhackme.com/room/trooper](https://tryhackme.com/room/trooper)
+Room link: [https://tryhackme.com/room/trooper](https://tryhackme.com/room/trooper)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

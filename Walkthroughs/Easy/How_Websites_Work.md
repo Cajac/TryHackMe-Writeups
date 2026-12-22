@@ -16,7 +16,8 @@ Description:
 To exploit a website, you first need to know how they are created.
 ```
 
-Room link: [https://tryhackme.com/room/howwebsiteswork](https://tryhackme.com/room/howwebsiteswork)
+Room link: [https://tryhackme.com/room/howwebsiteswork](https://tryhackme.com/room/howwebsiteswork)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

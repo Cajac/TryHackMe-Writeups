@@ -17,7 +17,8 @@ Learn about and exploit each of the OWASP Top 10 vulnerabilities;
 the 10 most critical web security risks.
 ```
 
-Room link: [https://tryhackme.com/room/owasptop102021](https://tryhackme.com/room/owasptop102021)
+Room link: [https://tryhackme.com/room/owasptop102021](https://tryhackme.com/room/owasptop102021)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

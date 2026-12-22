@@ -16,7 +16,8 @@ Description:
 Leak user's credentials using CVE-2024-21413 to bypass Outlook's Protected View.
 ```
 
-Room link: [https://tryhackme.com/room/monikerlink](https://tryhackme.com/room/monikerlink)
+Room link: [https://tryhackme.com/room/monikerlink](https://tryhackme.com/room/monikerlink)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

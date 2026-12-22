@@ -16,7 +16,8 @@ Description:
 Learn how to use Tcpdump to save, filter, and display packets.
 ```
 
-Room link: [https://tryhackme.com/room/tcpdump](https://tryhackme.com/room/tcpdump)
+Room link: [https://tryhackme.com/room/tcpdump](https://tryhackme.com/room/tcpdump)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

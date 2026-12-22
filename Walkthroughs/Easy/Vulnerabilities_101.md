@@ -16,7 +16,8 @@ Description:
 Understand the flaws of an application and apply your researching skills on some vulnerability databases.
 ```
 
-Room link: [https://tryhackme.com/room/vulnerabilities101](https://tryhackme.com/room/vulnerabilities101)
+Room link: [https://tryhackme.com/room/vulnerabilities101](https://tryhackme.com/room/vulnerabilities101)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

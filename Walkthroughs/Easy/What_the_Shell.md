@@ -16,7 +16,8 @@ Description:
 An introduction to sending and receiving (reverse/bind) shells when exploiting target machines.
 ```
 
-Room link: [https://tryhackme.com/room/introtoshells](https://tryhackme.com/room/introtoshells)
+Room link: [https://tryhackme.com/room/introtoshells](https://tryhackme.com/room/introtoshells)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

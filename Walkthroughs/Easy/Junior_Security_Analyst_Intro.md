@@ -17,7 +17,8 @@ Play through a day in the life of a Junior Security Analyst, their responsibilit
 qualifications needed to land a role as an analyst.
 ```
 
-Room link: [https://tryhackme.com/room/jrsecanalystintrouxo](https://tryhackme.com/room/jrsecanalystintrouxo)
+Room link: [https://tryhackme.com/room/jrsecanalystintrouxo](https://tryhackme.com/room/jrsecanalystintrouxo)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

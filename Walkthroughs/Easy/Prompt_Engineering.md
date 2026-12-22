@@ -16,7 +16,8 @@ Description:
 Learn how LLMs process text and craft effective prompts for security and adversarial testing.
 ```
 
-Room link: [https://tryhackme.com/room/promptengineeringaisec](https://tryhackme.com/room/promptengineeringaisec)
+Room link: [https://tryhackme.com/room/promptengineeringaisec](https://tryhackme.com/room/promptengineeringaisec)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

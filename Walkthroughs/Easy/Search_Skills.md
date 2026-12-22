@@ -16,7 +16,8 @@ Description:
 Learn to efficiently search the Internet and use specialized search engines and technical docs.
 ```
 
-Room link: [https://tryhackme.com/room/searchskills](https://tryhackme.com/room/searchskills)
+Room link: [https://tryhackme.com/room/searchskills](https://tryhackme.com/room/searchskills)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

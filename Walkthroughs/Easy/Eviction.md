@@ -16,7 +16,8 @@ Description:
 Unearth the monster from under your bed.
 ```
 
-Room link: [https://tryhackme.com/room/eviction](https://tryhackme.com/room/eviction)
+Room link: [https://tryhackme.com/room/eviction](https://tryhackme.com/room/eviction)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

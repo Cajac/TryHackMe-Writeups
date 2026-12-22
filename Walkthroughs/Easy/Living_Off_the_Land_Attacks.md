@@ -16,7 +16,8 @@ Description:
 Learn to detect and analyse Living Off the Land attacks using trusted Windows tools.
 ```
 
-Room link: [https://tryhackme.com/room/livingoffthelandattacks](https://tryhackme.com/room/livingoffthelandattacks)
+Room link: [https://tryhackme.com/room/livingoffthelandattacks](https://tryhackme.com/room/livingoffthelandattacks)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

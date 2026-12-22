@@ -16,7 +16,8 @@ Description:
 Understand how antivirus software works and what detection techniques are used to bypass malicious file checks.
 ```
 
-Room link: [https://tryhackme.com/room/introtoav](https://tryhackme.com/room/introtoav)
+Room link: [https://tryhackme.com/room/introtoav](https://tryhackme.com/room/introtoav)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

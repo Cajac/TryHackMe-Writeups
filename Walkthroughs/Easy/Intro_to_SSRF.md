@@ -17,7 +17,8 @@ Learn how to exploit Server-Side Request Forgery (SSRF) vulnerabilities, allowin
 internal server resources.
 ```
 
-Room link: [https://tryhackme.com/room/ssrfqi](https://tryhackme.com/room/ssrfqi)
+Room link: [https://tryhackme.com/room/ssrfqi](https://tryhackme.com/room/ssrfqi)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

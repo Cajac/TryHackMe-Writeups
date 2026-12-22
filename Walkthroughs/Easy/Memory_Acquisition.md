@@ -16,7 +16,8 @@ Description:
 Learn the techniques and best practices to acquire digitally sound memory.
 ```
 
-Room link: [https://tryhackme.com/room/memoryacquisition](https://tryhackme.com/room/memoryacquisition)
+Room link: [https://tryhackme.com/room/memoryacquisition](https://tryhackme.com/room/memoryacquisition)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

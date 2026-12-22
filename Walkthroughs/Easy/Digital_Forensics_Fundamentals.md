@@ -16,7 +16,8 @@ Description:
 Learn about digital forensics and related processes and experiment with a practical example.
 ```
 
-Room link: [https://tryhackme.com/room/digitalforensicsfundamentals](https://tryhackme.com/room/digitalforensicsfundamentals)
+Room link: [https://tryhackme.com/room/digitalforensicsfundamentals](https://tryhackme.com/room/digitalforensicsfundamentals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

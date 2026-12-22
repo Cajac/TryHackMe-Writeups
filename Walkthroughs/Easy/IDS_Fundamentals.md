@@ -16,7 +16,8 @@ Description:
 Learn the fundamentals of IDS, along with the experience of working with Snort.
 ```
 
-Room link: [https://tryhackme.com/room/idsfundamentals](https://tryhackme.com/room/idsfundamentals)
+Room link: [https://tryhackme.com/room/idsfundamentals](https://tryhackme.com/room/idsfundamentals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

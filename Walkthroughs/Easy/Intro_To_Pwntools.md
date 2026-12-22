@@ -16,7 +16,8 @@ Description:
 An introductory room for the binary exploit toolkit Pwntools.
 ```
 
-Room link: [https://tryhackme.com/room/introtopwntools](https://tryhackme.com/room/introtopwntools)
+Room link: [https://tryhackme.com/room/introtopwntools](https://tryhackme.com/room/introtopwntools)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

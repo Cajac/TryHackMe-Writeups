@@ -16,7 +16,8 @@ Description:
 Learn how to use simple tools such as traceroute, ping, telnet, and a web browser to gather information.
 ```
 
-Room link: [https://tryhackme.com/room/activerecon](https://tryhackme.com/room/activerecon)
+Room link: [https://tryhackme.com/room/activerecon](https://tryhackme.com/room/activerecon)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

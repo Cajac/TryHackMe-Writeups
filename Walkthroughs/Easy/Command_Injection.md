@@ -16,7 +16,8 @@ Description:
 Learn about a vulnerability allowing you to execute commands through a vulnerable app, and its remediations.
 ```
 
-Room link: [https://tryhackme.com/room/oscommandinjection](https://tryhackme.com/room/oscommandinjection)
+Room link: [https://tryhackme.com/room/oscommandinjection](https://tryhackme.com/room/oscommandinjection)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 A learn-by-doing approach to the find command
 ```
 
-Room link: [https://tryhackme.com/room/thefindcommand](https://tryhackme.com/room/thefindcommand)
+Room link: [https://tryhackme.com/room/thefindcommand](https://tryhackme.com/room/thefindcommand)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

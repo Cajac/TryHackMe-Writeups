@@ -16,7 +16,8 @@ Description:
 Learn about the SOC team and their processes.
 ```
 
-Room link: [https://tryhackme.com/room/socfundamentals](https://tryhackme.com/room/socfundamentals)
+Room link: [https://tryhackme.com/room/socfundamentals](https://tryhackme.com/room/socfundamentals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

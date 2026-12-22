@@ -17,7 +17,8 @@ Walkthrough on exploiting a Linux machine. Enumerate Samba for shares, manipulat
 proftpd and escalate your privileges with path variable manipulation.
 ```
 
-Room link: [https://tryhackme.com/room/kenobi](https://tryhackme.com/room/kenobi)
+Room link: [https://tryhackme.com/room/kenobi](https://tryhackme.com/room/kenobi)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

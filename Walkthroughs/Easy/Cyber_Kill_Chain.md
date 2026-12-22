@@ -17,7 +17,8 @@ The Cyber Kill Chain framework is designed for identification and prevention of 
 intrusions. You will learn what the adversaries need to do in order to achieve their goals.
 ```
 
-Room link: [https://tryhackme.com/room/cyberkillchainzmt](https://tryhackme.com/room/cyberkillchainzmt)
+Room link: [https://tryhackme.com/room/cyberkillchainzmt](https://tryhackme.com/room/cyberkillchainzmt)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

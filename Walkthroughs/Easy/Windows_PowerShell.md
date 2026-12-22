@@ -16,7 +16,8 @@ Description:
 Discover the "Power" in PowerShell and learn the basics.
 ```
 
-Room link: [https://tryhackme.com/room/windowspowershell](https://tryhackme.com/room/windowspowershell)
+Room link: [https://tryhackme.com/room/windowspowershell](https://tryhackme.com/room/windowspowershell)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn the methodology of enumerating websites by using tools such as Gobuster, Nikto and WPScan
 ```
 
-Room link: [https://tryhackme.com/room/webenumerationv2](https://tryhackme.com/room/webenumerationv2)
+Room link: [https://tryhackme.com/room/webenumerationv2](https://tryhackme.com/room/webenumerationv2)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

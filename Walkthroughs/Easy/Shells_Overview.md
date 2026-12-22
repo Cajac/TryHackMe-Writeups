@@ -16,7 +16,8 @@ Description:
 Learn about the different types of shells.
 ```
 
-Room link: [https://tryhackme.com/room/shellsoverview](https://tryhackme.com/room/shellsoverview)
+Room link: [https://tryhackme.com/room/shellsoverview](https://tryhackme.com/room/shellsoverview)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

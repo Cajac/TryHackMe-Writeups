@@ -16,7 +16,8 @@ Description:
 Learn how memory analysis helps detect threats during live investigations.
 ```
 
-Room link: [https://tryhackme.com/room/memoryanalysisintroduction](https://tryhackme.com/room/memoryanalysisintroduction)
+Room link: [https://tryhackme.com/room/memoryanalysisintroduction](https://tryhackme.com/room/memoryanalysisintroduction)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

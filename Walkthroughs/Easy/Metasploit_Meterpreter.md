@@ -16,7 +16,8 @@ Description:
 Take a deep dive into Meterpreter, and see how in-memory payloads can be used for post-exploitation.
 ```
 
-Room link: [https://tryhackme.com/room/meterpreter](https://tryhackme.com/room/meterpreter)
+Room link: [https://tryhackme.com/room/meterpreter](https://tryhackme.com/room/meterpreter)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

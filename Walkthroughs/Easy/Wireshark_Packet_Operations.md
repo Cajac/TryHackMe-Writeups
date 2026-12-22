@@ -16,7 +16,8 @@ Description:
 Learn the fundamentals of packet analysis with Wireshark and how to find the needle in the haystack!
 ```
 
-Room link: [https://tryhackme.com/room/wiresharkpacketoperations](https://tryhackme.com/room/wiresharkpacketoperations)
+Room link: [https://tryhackme.com/room/wiresharkpacketoperations](https://tryhackme.com/room/wiresharkpacketoperations)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

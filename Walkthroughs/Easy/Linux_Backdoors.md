@@ -16,7 +16,8 @@ Description:
 Learn all the different techniques used to backdoor a linux machine!
 ```
 
-Room link: [https://tryhackme.com/room/linuxbackdoors](https://tryhackme.com/room/linuxbackdoors)
+Room link: [https://tryhackme.com/room/linuxbackdoors](https://tryhackme.com/room/linuxbackdoors)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

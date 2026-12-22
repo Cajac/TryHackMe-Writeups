@@ -16,7 +16,8 @@ Description:
 Learn the essential Windows commands.
 ```
 
-Room link: [https://tryhackme.com/room/windowscommandline](https://tryhackme.com/room/windowscommandline)
+Room link: [https://tryhackme.com/room/windowscommandline](https://tryhackme.com/room/windowscommandline)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

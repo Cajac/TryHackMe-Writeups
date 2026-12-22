@@ -16,7 +16,8 @@ Description:
 An introduction to Kubernetes covering the basics of cluster creation and hardening.
 ```
 
-Room link: [https://tryhackme.com/room/introtok8s](https://tryhackme.com/room/introtok8s)
+Room link: [https://tryhackme.com/room/introtok8s](https://tryhackme.com/room/introtok8s)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

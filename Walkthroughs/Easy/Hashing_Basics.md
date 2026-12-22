@@ -16,7 +16,8 @@ Description:
 Learn about hashing functions and their uses in password verification and file integrity checking.
 ```
 
-Room link: [https://tryhackme.com/room/hashingbasics](https://tryhackme.com/room/hashingbasics)
+Room link: [https://tryhackme.com/room/hashingbasics](https://tryhackme.com/room/hashingbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -17,7 +17,8 @@ Learn how all the individual components of the web work together to bring you ac
 favourite web sites.
 ```
 
-Room link: [https://tryhackme.com/room/puttingitalltogether](https://tryhackme.com/room/puttingitalltogether)
+Room link: [https://tryhackme.com/room/puttingitalltogether](https://tryhackme.com/room/puttingitalltogether)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

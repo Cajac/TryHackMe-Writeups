@@ -16,7 +16,8 @@ Description:
 Learn how you can use the tools inside the REMnux VM.
 ```
 
-Room link: [https://tryhackme.com/room/remnuxgettingstarted](https://tryhackme.com/room/remnuxgettingstarted)
+Room link: [https://tryhackme.com/room/remnuxgettingstarted](https://tryhackme.com/room/remnuxgettingstarted)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

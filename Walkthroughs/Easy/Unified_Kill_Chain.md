@@ -17,7 +17,8 @@ The Unified Kill Chain is a framework which establishes the phases of an attack,
 and a means of identifying and mitigating risk to IT assets.
 ```
 
-Room link: [https://tryhackme.com/room/unifiedkillchain](https://tryhackme.com/room/unifiedkillchain)
+Room link: [https://tryhackme.com/room/unifiedkillchain](https://tryhackme.com/room/unifiedkillchain)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

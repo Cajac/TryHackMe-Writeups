@@ -16,7 +16,8 @@ Description:
 Learn to use the Sysinternals tools to analyze Windows systems or applications.
 ```
 
-Room link: [https://tryhackme.com/room/btsysinternalssg](https://tryhackme.com/room/btsysinternalssg)
+Room link: [https://tryhackme.com/room/btsysinternalssg](https://tryhackme.com/room/btsysinternalssg)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

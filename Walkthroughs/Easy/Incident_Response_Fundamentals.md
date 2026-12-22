@@ -16,7 +16,8 @@ Description:
 Learn how to perform Incident Response in cyber security.
 ```
 
-Room link: [https://tryhackme.com/room/incidentresponsefundamentals](https://tryhackme.com/room/incidentresponsefundamentals)
+Room link: [https://tryhackme.com/room/incidentresponsefundamentals](https://tryhackme.com/room/incidentresponsefundamentals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

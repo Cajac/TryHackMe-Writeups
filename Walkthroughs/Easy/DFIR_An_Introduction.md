@@ -16,7 +16,8 @@ Description:
 Introductory room for the DFIR module
 ```
 
-Room link: [https://tryhackme.com/room/introductoryroomdfirmodule](https://tryhackme.com/room/introductoryroomdfirmodule)
+Room link: [https://tryhackme.com/room/introductoryroomdfirmodule](https://tryhackme.com/room/introductoryroomdfirmodule)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

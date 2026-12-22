@@ -16,7 +16,8 @@ Description:
 Learn how to implement the mechanisms designed to secure your Docker containers.
 ```
 
-Room link: [https://tryhackme.com/room/containerhardening](https://tryhackme.com/room/containerhardening)
+Room link: [https://tryhackme.com/room/containerhardening](https://tryhackme.com/room/containerhardening)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

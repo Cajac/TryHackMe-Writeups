@@ -17,7 +17,8 @@ Hack into a Mr. Robot themed Windows machine. Use metasploit for initial access,
 privilege escalation enumeration and learn a new technique to get Administrator access.
 ```
 
-Room link: [https://tryhackme.com/room/steelmountain](https://tryhackme.com/room/steelmountain)
+Room link: [https://tryhackme.com/room/steelmountain](https://tryhackme.com/room/steelmountain)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

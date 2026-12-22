@@ -16,7 +16,8 @@ Description:
 Learn how to utilize Sysmon to monitor and log your endpoints and environments.
 ```
 
-Room link: [https://tryhackme.com/room/sysmon](https://tryhackme.com/room/sysmon)
+Room link: [https://tryhackme.com/room/sysmon](https://tryhackme.com/room/sysmon)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

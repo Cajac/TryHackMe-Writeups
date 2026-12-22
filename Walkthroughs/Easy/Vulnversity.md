@@ -16,7 +16,8 @@ Description:
 Learn about active recon, web app attacks and privilege escalation.
 ```
 
-Room link: [https://tryhackme.com/room/vulnversity](https://tryhackme.com/room/vulnversity)
+Room link: [https://tryhackme.com/room/vulnversity](https://tryhackme.com/room/vulnversity)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

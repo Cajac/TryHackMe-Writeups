@@ -16,7 +16,8 @@ Description:
 Learn how TLS, SSH, and VPN can secure your network traffic.
 ```
 
-Room link: [https://tryhackme.com/room/networkingsecureprotocols](https://tryhackme.com/room/networkingsecureprotocols)
+Room link: [https://tryhackme.com/room/networkingsecureprotocols](https://tryhackme.com/room/networkingsecureprotocols)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

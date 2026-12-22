@@ -16,7 +16,8 @@ Description:
 Learn about SQL injection and exploit this vulnerability through the SQLMap tool.
 ```
 
-Room link: [https://tryhackme.com/room/sqlmapthebasics](https://tryhackme.com/room/sqlmapthebasics)
+Room link: [https://tryhackme.com/room/sqlmapthebasics](https://tryhackme.com/room/sqlmapthebasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn how to enumerate an Active Directory network and get initial access.
 ```
 
-Room link: [https://tryhackme.com/room/adbasicenumeration](https://tryhackme.com/room/adbasicenumeration)
+Room link: [https://tryhackme.com/room/adbasicenumeration](https://tryhackme.com/room/adbasicenumeration)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

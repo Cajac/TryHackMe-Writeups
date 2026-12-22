@@ -17,7 +17,8 @@ Learn the applications and language that is Yara for everything threat intellige
 forensics, and threat hunting!
 ```
 
-Room link: [https://tryhackme.com/room/yara](https://tryhackme.com/room/yara)
+Room link: [https://tryhackme.com/room/yara](https://tryhackme.com/room/yara)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

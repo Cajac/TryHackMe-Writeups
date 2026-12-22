@@ -16,7 +16,8 @@ Description:
 Learn how to defeat logins and other authentication mechanisms to allow you access to unpermitted areas.
 ```
 
-Room link: [https://tryhackme.com/room/authenticationbypass](https://tryhackme.com/room/authenticationbypass)
+Room link: [https://tryhackme.com/room/authenticationbypass](https://tryhackme.com/room/authenticationbypass)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

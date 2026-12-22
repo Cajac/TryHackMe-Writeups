@@ -16,7 +16,8 @@ Description:
 Learn why virtualisation powers modern IT, improving efficiency and safely isolating environments.
 ```
 
-Room link: [https://tryhackme.com/room/virtualisationbasics](https://tryhackme.com/room/virtualisationbasics)
+Room link: [https://tryhackme.com/room/virtualisationbasics](https://tryhackme.com/room/virtualisationbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

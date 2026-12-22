@@ -16,7 +16,8 @@ Description:
 This room is an introduction to CyberChef, the Swiss Army knife for cyber security professionals.
 ```
 
-Room link: [https://tryhackme.com/room/cyberchefbasics](https://tryhackme.com/room/cyberchefbasics)
+Room link: [https://tryhackme.com/room/cyberchefbasics](https://tryhackme.com/room/cyberchefbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Discover how public key ciphers such as RSA work and explore their role in applications such as SSH.
 ```
 
-Room link: [https://tryhackme.com/room/publickeycrypto](https://tryhackme.com/room/publickeycrypto)
+Room link: [https://tryhackme.com/room/publickeycrypto](https://tryhackme.com/room/publickeycrypto)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

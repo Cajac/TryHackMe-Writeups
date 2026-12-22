@@ -16,7 +16,8 @@ Description:
 Four web stacks, four CVEs: fingerprint MERN, Next.js, Django, and LAMP, then exploit each one.
 ```
 
-Room link: [https://tryhackme.com/room/modernwebstacks](https://tryhackme.com/room/modernwebstacks)
+Room link: [https://tryhackme.com/room/modernwebstacks](https://tryhackme.com/room/modernwebstacks)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn how some of the common vulnerabilities found within Docker containers can be exploited.
 ```
 
-Room link: [https://tryhackme.com/room/containervulnerabilitiesDG](https://tryhackme.com/room/containervulnerabilitiesDG)
+Room link: [https://tryhackme.com/room/containervulnerabilitiesDG](https://tryhackme.com/room/containervulnerabilitiesDG)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

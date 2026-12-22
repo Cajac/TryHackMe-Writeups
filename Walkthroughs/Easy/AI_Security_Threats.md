@@ -16,7 +16,8 @@ Description:
 Explore the vulnerabilities AI introduces, how attackers exploit it, and how defenders fight back.
 ```
 
-Room link: [https://tryhackme.com/room/aisecuritythreats](https://tryhackme.com/room/aisecuritythreats)
+Room link: [https://tryhackme.com/room/aisecuritythreats](https://tryhackme.com/room/aisecuritythreats)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

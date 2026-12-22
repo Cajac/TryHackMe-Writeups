@@ -16,7 +16,8 @@ Description:
 Learn about the technologies and benefits of containerisation.
 ```
 
-Room link: [https://tryhackme.com/room/introtocontainerisation](https://tryhackme.com/room/introtocontainerisation)
+Room link: [https://tryhackme.com/room/introtocontainerisation](https://tryhackme.com/room/introtocontainerisation)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

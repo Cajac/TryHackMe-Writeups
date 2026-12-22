@@ -16,7 +16,8 @@ Description:
 Learn the basics of Wireshark and how to analyse protocols and PCAPs.
 ```
 
-Room link: [https://tryhackme.com/room/wiresharkthebasics](https://tryhackme.com/room/wiresharkthebasics)
+Room link: [https://tryhackme.com/room/wiresharkthebasics](https://tryhackme.com/room/wiresharkthebasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

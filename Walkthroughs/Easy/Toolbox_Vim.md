@@ -17,7 +17,8 @@ Learn vim, a universal text editor that can be incredibly powerful when used pro
 text editing to editing of binary files, Vim can be an important arsenal in a security toolkit.
 ```
 
-Room link: [https://tryhackme.com/room/toolboxvim](https://tryhackme.com/room/toolboxvim)
+Room link: [https://tryhackme.com/room/toolboxvim](https://tryhackme.com/room/toolboxvim)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

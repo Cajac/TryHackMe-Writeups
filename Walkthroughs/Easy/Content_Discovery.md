@@ -16,7 +16,8 @@ Description:
 Discover hidden web content using manual techniques, OSINT, and Gobuster enumeration.
 ```
 
-Room link: [https://tryhackme.com/room/contentdiscoveryx](https://tryhackme.com/room/contentdiscoveryx)
+Room link: [https://tryhackme.com/room/contentdiscoveryx](https://tryhackme.com/room/contentdiscoveryx)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

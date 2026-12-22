@@ -16,7 +16,8 @@ Description:
 Learn how to use Extensions to broaden the functionality of Burp Suite.
 ```
 
-Room link: [https://tryhackme.com/room/burpsuiteextensions](https://tryhackme.com/room/burpsuiteextensions)
+Room link: [https://tryhackme.com/room/burpsuiteextensions](https://tryhackme.com/room/burpsuiteextensions)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

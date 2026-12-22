@@ -16,7 +16,8 @@ Description:
 Learn in-depth how nmap TCP connect scan, TCP SYN port scan, and UDP port scan work.
 ```
 
-Room link: [https://tryhackme.com/room/nmap02](https://tryhackme.com/room/nmap02)
+Room link: [https://tryhackme.com/room/nmap02](https://tryhackme.com/room/nmap02)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

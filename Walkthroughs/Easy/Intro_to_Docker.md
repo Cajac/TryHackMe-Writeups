@@ -16,7 +16,8 @@ Description:
 Learn to create, build and deploy Docker containers!
 ```
 
-Room link: [https://tryhackme.com/room/introtodockerk8pdqk](https://tryhackme.com/room/introtodockerk8pdqk)
+Room link: [https://tryhackme.com/room/introtodockerk8pdqk](https://tryhackme.com/room/introtodockerk8pdqk)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

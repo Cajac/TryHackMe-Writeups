@@ -16,7 +16,8 @@ Description:
 Learn the arsenal of investigative tools in FlareVM.
 ```
 
-Room link: [https://tryhackme.com/room/flarevmarsenaloftools](https://tryhackme.com/room/flarevmarsenaloftools)
+Room link: [https://tryhackme.com/room/flarevmarsenaloftools](https://tryhackme.com/room/flarevmarsenaloftools)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

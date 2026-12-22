@@ -16,7 +16,8 @@ Description:
 An introduction to GraphQL Hacking.
 ```
 
-Room link: [https://tryhackme.com/room/introtographqlhacking](https://tryhackme.com/room/introtographqlhacking)
+Room link: [https://tryhackme.com/room/introtographqlhacking](https://tryhackme.com/room/introtographqlhacking)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

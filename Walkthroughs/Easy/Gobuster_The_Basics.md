@@ -16,7 +16,8 @@ Description:
 This room focuses on an introduction to Gobuster, an offensive security tool used for enumeration.
 ```
 
-Room link: [https://tryhackme.com/room/gobusterthebasics](https://tryhackme.com/room/gobusterthebasics)
+Room link: [https://tryhackme.com/room/gobusterthebasics](https://tryhackme.com/room/gobusterthebasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

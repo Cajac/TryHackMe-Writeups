@@ -16,7 +16,8 @@ Description:
 Introducing cyber threat intelligence and related topics, such as relevant standards and frameworks.
 ```
 
-Room link: [https://tryhackme.com/room/cyberthreatintel](https://tryhackme.com/room/cyberthreatintel)
+Room link: [https://tryhackme.com/room/cyberthreatintel](https://tryhackme.com/room/cyberthreatintel)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

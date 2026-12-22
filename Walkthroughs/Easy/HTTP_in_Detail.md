@@ -16,7 +16,8 @@ Description:
 Learn about how you request content from a web server using the HTTP protocol
 ```
 
-Room link: [https://tryhackme.com/room/httpindetail](https://tryhackme.com/room/httpindetail)
+Room link: [https://tryhackme.com/room/httpindetail](https://tryhackme.com/room/httpindetail)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

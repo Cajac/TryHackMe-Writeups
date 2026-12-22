@@ -17,7 +17,8 @@ Learn the importance and beginner skills of crafting custom proof of concept (Po
 many different sources.
 ```
 
-Room link: [https://tryhackme.com/room/intropocscripting](https://tryhackme.com/room/intropocscripting)
+Room link: [https://tryhackme.com/room/intropocscripting](https://tryhackme.com/room/intropocscripting)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

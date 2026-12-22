@@ -16,7 +16,8 @@ Description:
 This room will introduce the basic concepts and functionality provided by Active Directory.
 ```
 
-Room link: [https://tryhackme.com/room/winadbasics](https://tryhackme.com/room/winadbasics)
+Room link: [https://tryhackme.com/room/winadbasics](https://tryhackme.com/room/winadbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

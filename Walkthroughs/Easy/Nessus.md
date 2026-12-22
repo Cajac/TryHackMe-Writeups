@@ -16,7 +16,8 @@ Description:
 Learn how to set up and use Nessus, a popular vulnerability scanner.
 ```
 
-Room link: [https://tryhackme.com/room/rpnessusredux](https://tryhackme.com/room/rpnessusredux)
+Room link: [https://tryhackme.com/room/rpnessusredux](https://tryhackme.com/room/rpnessusredux)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

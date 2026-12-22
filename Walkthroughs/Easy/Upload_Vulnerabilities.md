@@ -16,7 +16,8 @@ Description:
 Tutorial room exploring some basic file-upload vulnerabilities in websites
 ```
 
-Room link: [https://tryhackme.com/room/uploadvulns](https://tryhackme.com/room/uploadvulns)
+Room link: [https://tryhackme.com/room/uploadvulns](https://tryhackme.com/room/uploadvulns)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

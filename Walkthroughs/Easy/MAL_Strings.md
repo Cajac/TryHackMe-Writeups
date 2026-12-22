@@ -16,7 +16,8 @@ Description:
 Investigating "strings" within an application and why these values are important!
 ```
 
-Room link: [https://tryhackme.com/room/malstrings](https://tryhackme.com/room/malstrings)
+Room link: [https://tryhackme.com/room/malstrings](https://tryhackme.com/room/malstrings)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

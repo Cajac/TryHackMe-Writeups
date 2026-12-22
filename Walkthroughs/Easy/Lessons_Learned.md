@@ -16,7 +16,8 @@ Description:
 A look into the fifth phase of the Incident Response framework: Lessons Learned.
 ```
 
-Room link: [https://tryhackme.com/room/lessonslearned](https://tryhackme.com/room/lessonslearned)
+Room link: [https://tryhackme.com/room/lessonslearned](https://tryhackme.com/room/lessonslearned)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

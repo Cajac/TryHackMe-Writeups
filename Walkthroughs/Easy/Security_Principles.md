@@ -16,7 +16,8 @@ Description:
 Learn about the security triad and common security models and principles.
 ```
 
-Room link: [https://tryhackme.com/room/securityprinciples](https://tryhackme.com/room/securityprinciples)
+Room link: [https://tryhackme.com/room/securityprinciples](https://tryhackme.com/room/securityprinciples)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn what network analysis is, why it is essential, how to collect network traffic and which tools are available
 ```
 
-Room link: [https://tryhackme.com/room/networktrafficbasics](https://tryhackme.com/room/networktrafficbasics)
+Room link: [https://tryhackme.com/room/networktrafficbasics](https://tryhackme.com/room/networktrafficbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

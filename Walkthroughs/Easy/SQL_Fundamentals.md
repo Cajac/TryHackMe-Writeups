@@ -16,7 +16,8 @@ Description:
 Learn how to perform basic SQL queries to retrieve and manage data in a database.
 ```
 
-Room link: [https://tryhackme.com/room/sqlfundamentals](https://tryhackme.com/room/sqlfundamentals)
+Room link: [https://tryhackme.com/room/sqlfundamentals](https://tryhackme.com/room/sqlfundamentals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

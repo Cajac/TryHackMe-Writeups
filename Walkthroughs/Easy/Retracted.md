@@ -16,7 +16,8 @@ Description:
 Investigate the case of the missing ransomware.
 ```
 
-Room link: [https://tryhackme.com/room/retracted](https://tryhackme.com/room/retracted)
+Room link: [https://tryhackme.com/room/retracted](https://tryhackme.com/room/retracted)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

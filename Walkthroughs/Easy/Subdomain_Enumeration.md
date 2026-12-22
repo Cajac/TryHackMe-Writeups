@@ -16,7 +16,8 @@ Description:
 Learn the various ways of discovering subdomains to expand your attack surface of a target.
 ```
 
-Room link: [https://tryhackme.com/room/subdomainenumeration](https://tryhackme.com/room/subdomainenumeration)
+Room link: [https://tryhackme.com/room/subdomainenumeration](https://tryhackme.com/room/subdomainenumeration)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

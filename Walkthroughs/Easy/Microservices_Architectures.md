@@ -17,7 +17,8 @@ Explore the problems associated with building a Microservice Architecture and ho
 these to build a secure environment.
 ```
 
-Room link: [https://tryhackme.com/room/microservicearchitectures](https://tryhackme.com/room/microservicearchitectures)
+Room link: [https://tryhackme.com/room/microservicearchitectures](https://tryhackme.com/room/microservicearchitectures)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

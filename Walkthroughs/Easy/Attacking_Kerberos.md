@@ -16,7 +16,8 @@ Description:
 Learn how to abuse the Kerberos Ticket Granting Service inside of a Windows Domain Controller
 ```
 
-Room link: [https://tryhackme.com/room/attackingkerberos](https://tryhackme.com/room/attackingkerberos)
+Room link: [https://tryhackme.com/room/attackingkerberos](https://tryhackme.com/room/attackingkerberos)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

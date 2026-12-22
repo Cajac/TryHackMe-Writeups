@@ -16,7 +16,8 @@ Description:
 Search large datasets efficiently with advanced queries in Kibana.
 ```
 
-Room link: [https://tryhackme.com/room/advancedelkqueries](https://tryhackme.com/room/advancedelkqueries)
+Room link: [https://tryhackme.com/room/advancedelkqueries](https://tryhackme.com/room/advancedelkqueries)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

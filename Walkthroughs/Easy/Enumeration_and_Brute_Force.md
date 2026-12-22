@@ -16,7 +16,8 @@ Description:
 Enumerate and brute force authentication mechanisms.
 ```
 
-Room link: [https://tryhackme.com/room/enumerationbruteforce](https://tryhackme.com/room/enumerationbruteforce)
+Room link: [https://tryhackme.com/room/enumerationbruteforce](https://tryhackme.com/room/enumerationbruteforce)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn about fundamentals, methodology, and tooling for endpoint security monitoring.
 ```
 
-Room link: [https://tryhackme.com/room/introtoendpointsecurity](https://tryhackme.com/room/introtoendpointsecurity)
+Room link: [https://tryhackme.com/room/introtoendpointsecurity](https://tryhackme.com/room/introtoendpointsecurity)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

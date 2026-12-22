@@ -16,7 +16,8 @@ Description:
 Understand how SOC analysts use Splunk for log investigations.
 ```
 
-Room link: [https://tryhackme.com/room/splunk101](https://tryhackme.com/room/splunk101)
+Room link: [https://tryhackme.com/room/splunk101](https://tryhackme.com/room/splunk101)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

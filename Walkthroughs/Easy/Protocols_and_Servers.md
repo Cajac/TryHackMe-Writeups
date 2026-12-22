@@ -16,7 +16,8 @@ Description:
 Learn about common protocols such as HTTP, FTP, POP3, SMTP and IMAP, along with related insecurities.
 ```
 
-Room link: [https://tryhackme.com/room/protocolsandservers](https://tryhackme.com/room/protocolsandservers)
+Room link: [https://tryhackme.com/room/protocolsandservers](https://tryhackme.com/room/protocolsandservers)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

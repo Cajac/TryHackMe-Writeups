@@ -16,7 +16,8 @@ Description:
 A crash course in x86 architecture to enable us in malware reverse engineering.
 ```
 
-Room link: [https://tryhackme.com/room/x8664arch](https://tryhackme.com/room/x8664arch)
+Room link: [https://tryhackme.com/room/x8664arch](https://tryhackme.com/room/x8664arch)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

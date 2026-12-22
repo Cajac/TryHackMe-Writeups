@@ -16,7 +16,8 @@ Description:
 An introduction to Security Information and Event Management.
 ```
 
-Room link: [https://tryhackme.com/room/introtosiem](https://tryhackme.com/room/introtosiem)
+Room link: [https://tryhackme.com/room/introtosiem](https://tryhackme.com/room/introtosiem)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

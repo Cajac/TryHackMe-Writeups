@@ -17,7 +17,8 @@ Manually review a web application for security issues using only your browsers d
 Hacking with just your browser, no tools or scripts.
 ```
 
-Room link: [https://tryhackme.com/room/walkinganapplication](https://tryhackme.com/room/walkinganapplication)
+Room link: [https://tryhackme.com/room/walkinganapplication](https://tryhackme.com/room/walkinganapplication)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Let's cover the basics of Osquery.
 ```
 
-Room link: [https://tryhackme.com/room/osqueryf8](https://tryhackme.com/room/osqueryf8)
+Room link: [https://tryhackme.com/room/osqueryf8](https://tryhackme.com/room/osqueryf8)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

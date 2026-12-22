@@ -16,7 +16,8 @@ Description:
 Manually review a web application for security issues using only your browser's developer tools.
 ```
 
-Room link: [https://tryhackme.com/room/walkinganapp](https://tryhackme.com/room/walkinganapp)
+Room link: [https://tryhackme.com/room/walkinganapp](https://tryhackme.com/room/walkinganapp)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -17,7 +17,8 @@ Learn to attack WPA(2) networks! Ideally you'll want a smartphone with you for t
 that supports hosting wifi hotspots so you can follow along.
 ```
 
-Room link: [https://tryhackme.com/room/wifihacking101](https://tryhackme.com/room/wifihacking101)
+Room link: [https://tryhackme.com/room/wifihacking101](https://tryhackme.com/room/wifihacking101)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Understand how SQL injection attacks work and how to exploit this vulnerability.
 ```
 
-Room link: [https://tryhackme.com/room/sqlilab](https://tryhackme.com/room/sqlilab)
+Room link: [https://tryhackme.com/room/sqlilab](https://tryhackme.com/room/sqlilab)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

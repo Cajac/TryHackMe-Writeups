@@ -16,7 +16,8 @@ Description:
 Learn what logs are and how to analyze them for effective investigation.
 ```
 
-Room link: [https://tryhackme.com/room/logsfundamentals](https://tryhackme.com/room/logsfundamentals)
+Room link: [https://tryhackme.com/room/logsfundamentals](https://tryhackme.com/room/logsfundamentals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

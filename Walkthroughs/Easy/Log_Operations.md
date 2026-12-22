@@ -16,7 +16,8 @@ Description:
 Learn the operation process details.
 ```
 
-Room link: [https://tryhackme.com/room/logoperations](https://tryhackme.com/room/logoperations)
+Room link: [https://tryhackme.com/room/logoperations](https://tryhackme.com/room/logoperations)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn about the essential tools for passive reconnaissance, such as whois, nslookup, and dig.
 ```
 
-Room link: [https://tryhackme.com/room/passiverecon](https://tryhackme.com/room/passiverecon)
+Room link: [https://tryhackme.com/room/passiverecon](https://tryhackme.com/room/passiverecon)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

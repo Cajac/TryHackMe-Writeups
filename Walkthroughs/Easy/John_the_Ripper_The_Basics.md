@@ -16,7 +16,8 @@ Description:
 Learn how to use John the Ripper, a powerful and adaptable hash-cracking tool.
 ```
 
-Room link: [https://tryhackme.com/room/johntheripperbasics](https://tryhackme.com/room/johntheripperbasics)
+Room link: [https://tryhackme.com/room/johntheripperbasics](https://tryhackme.com/room/johntheripperbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

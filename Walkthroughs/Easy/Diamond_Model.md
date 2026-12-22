@@ -17,7 +17,8 @@ Learn about the four core features of the Diamond Model of Intrusion Analysis:
 adversary, infrastructure, capability, and victim.
 ```
 
-Room link: [https://tryhackme.com/room/diamondmodelrmuwwg42](https://tryhackme.com/room/diamondmodelrmuwwg42)
+Room link: [https://tryhackme.com/room/diamondmodelrmuwwg42](https://tryhackme.com/room/diamondmodelrmuwwg42)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

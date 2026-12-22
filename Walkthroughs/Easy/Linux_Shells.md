@@ -16,7 +16,8 @@ Description:
 Learn about scripting and the different types of Linux shells.
 ```
 
-Room link: [https://tryhackme.com/room/linuxshells](https://tryhackme.com/room/linuxshells)
+Room link: [https://tryhackme.com/room/linuxshells](https://tryhackme.com/room/linuxshells)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

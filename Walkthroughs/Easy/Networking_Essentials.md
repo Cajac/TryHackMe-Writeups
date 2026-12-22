@@ -16,7 +16,8 @@ Description:
 Explore networking protocols from automatic configuration to routing packets to the destination.
 ```
 
-Room link: [https://tryhackme.com/room/networkingessentials](https://tryhackme.com/room/networkingessentials)
+Room link: [https://tryhackme.com/room/networkingessentials](https://tryhackme.com/room/networkingessentials)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 How it works and how can I exploit it?
 ```
 
-Room link: [https://tryhackme.com/room/flask](https://tryhackme.com/room/flask)
+Room link: [https://tryhackme.com/room/flask](https://tryhackme.com/room/flask)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

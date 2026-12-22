@@ -16,7 +16,8 @@ Description:
 Learn about A02, A03, A04, and A06 and how they related to design flaws in the application.
 ```
 
-Room link: [https://tryhackme.com/room/owasptopten2025two](https://tryhackme.com/room/owasptopten2025two)
+Room link: [https://tryhackme.com/room/owasptopten2025two](https://tryhackme.com/room/owasptopten2025two)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

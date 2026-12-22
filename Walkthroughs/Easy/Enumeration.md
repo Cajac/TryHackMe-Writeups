@@ -16,7 +16,8 @@ Description:
 This room is an introduction to enumeration when approaching an unknown corporate environment.
 ```
 
-Room link: [https://tryhackme.com/room/enumerationpe](https://tryhackme.com/room/enumerationpe)
+Room link: [https://tryhackme.com/room/enumerationpe](https://tryhackme.com/room/enumerationpe)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn how to use JavaScript to add interactivity to a website and understand associated vulnerabilities.
 ```
 
-Room link: [https://tryhackme.com/room/javascriptessentials](https://tryhackme.com/room/javascriptessentials)
+Room link: [https://tryhackme.com/room/javascriptessentials](https://tryhackme.com/room/javascriptessentials)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

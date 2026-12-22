@@ -16,7 +16,8 @@ Description:
 Deploy & hack into a Windows machine, leveraging common misconfigurations issues.
 ```
 
-Room link: [https://tryhackme.com/room/blue](https://tryhackme.com/room/blue)
+Room link: [https://tryhackme.com/room/blue](https://tryhackme.com/room/blue)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

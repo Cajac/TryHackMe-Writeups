@@ -18,7 +18,8 @@ difficulty it will cause for an adversary to change the indicators associated wi
 and their campaign.
 ```
 
-Room link: [https://tryhackme.com/room/pyramidofpainax](https://tryhackme.com/room/pyramidofpainax)
+Room link: [https://tryhackme.com/room/pyramidofpainax](https://tryhackme.com/room/pyramidofpainax)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

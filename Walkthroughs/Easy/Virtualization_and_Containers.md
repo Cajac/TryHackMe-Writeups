@@ -16,7 +16,8 @@ Description:
 Introduction to common virtualization technologies and applications.
 ```
 
-Room link: [https://tryhackme.com/room/virtualizationandcontainers](https://tryhackme.com/room/virtualizationandcontainers)
+Room link: [https://tryhackme.com/room/virtualizationandcontainers](https://tryhackme.com/room/virtualizationandcontainers)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

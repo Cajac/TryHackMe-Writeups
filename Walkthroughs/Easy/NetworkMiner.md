@@ -16,7 +16,8 @@ Description:
 Learn how to use NetworkMiner to analyse recorded traffic files and practice network forensics activities.
 ```
 
-Room link: [https://tryhackme.com/room/networkminer](https://tryhackme.com/room/networkminer)
+Room link: [https://tryhackme.com/room/networkminer](https://tryhackme.com/room/networkminer)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

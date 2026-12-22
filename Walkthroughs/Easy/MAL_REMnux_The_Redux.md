@@ -18,7 +18,8 @@ forensics of a victim of Jigsaw Ransomware; all done using the Linux-based REMnu
 apart of my Malware Analysis series
 ```
 
-Room link: [https://tryhackme.com/room/malremnuxv2](https://tryhackme.com/room/malremnuxv2)
+Room link: [https://tryhackme.com/room/malremnuxv2](https://tryhackme.com/room/malremnuxv2)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

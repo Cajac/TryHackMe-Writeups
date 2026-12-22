@@ -16,7 +16,8 @@ Description:
 Learn how to get started with basic Buffer Overflows!
 ```
 
-Room link: [https://tryhackme.com/room/bof1](https://tryhackme.com/room/bof1)
+Room link: [https://tryhackme.com/room/bof1](https://tryhackme.com/room/bof1)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

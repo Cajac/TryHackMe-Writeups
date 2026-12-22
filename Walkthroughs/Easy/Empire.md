@@ -16,7 +16,8 @@ Description:
 Learn how to use Empire and it's GUI Starkiller, a powerful post-exploitation C2 framework.
 ```
 
-Room link: [https://tryhackme.com/room/rppsempire](https://tryhackme.com/room/rppsempire)
+Room link: [https://tryhackme.com/room/rppsempire](https://tryhackme.com/room/rppsempire)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

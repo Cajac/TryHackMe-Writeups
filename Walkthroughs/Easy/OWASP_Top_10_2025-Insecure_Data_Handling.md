@@ -16,7 +16,8 @@ Description:
 Learn about A04, A05, and A08 as they related to insecure data handling.
 ```
 
-Room link: [https://tryhackme.com/room/owasptopten2025three](https://tryhackme.com/room/owasptopten2025three)
+Room link: [https://tryhackme.com/room/owasptopten2025three](https://tryhackme.com/room/owasptopten2025three)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

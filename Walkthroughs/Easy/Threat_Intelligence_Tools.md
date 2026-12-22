@@ -16,7 +16,8 @@ Description:
 Explore different OSINT tools used to conduct security threat assessments and investigations.
 ```
 
-Room link: [https://tryhackme.com/room/threatinteltools](https://tryhackme.com/room/threatinteltools)
+Room link: [https://tryhackme.com/room/threatinteltools](https://tryhackme.com/room/threatinteltools)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

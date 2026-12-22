@@ -17,7 +17,8 @@ Explore the core processes within a Windows operating system and understand what
 This foundational knowledge will help you identify malicious processes running on an endpoint!
 ```
 
-Room link: [https://tryhackme.com/room/btwindowsinternals](https://tryhackme.com/room/btwindowsinternals)
+Room link: [https://tryhackme.com/room/btwindowsinternals](https://tryhackme.com/room/btwindowsinternals)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 An intro to log analysis, best practices, and essential tools for effective detection and response.
 ```
 
-Room link: [https://tryhackme.com/room/introtologanalysis](https://tryhackme.com/room/introtologanalysis)
+Room link: [https://tryhackme.com/room/introtologanalysis](https://tryhackme.com/room/introtologanalysis)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

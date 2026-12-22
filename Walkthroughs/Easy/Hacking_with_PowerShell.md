@@ -16,7 +16,8 @@ Description:
 Learn the basics of PowerShell and PowerShell Scripting
 ```
 
-Room link: [https://tryhackme.com/room/powershell](https://tryhackme.com/room/powershell)
+Room link: [https://tryhackme.com/room/powershell](https://tryhackme.com/room/powershell)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

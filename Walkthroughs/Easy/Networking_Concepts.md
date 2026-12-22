@@ -16,7 +16,8 @@ Description:
 Learn about the ISO OSI model and the TCP/IP protocol suite.
 ```
 
-Room link: [https://tryhackme.com/room/networkingconcepts](https://tryhackme.com/room/networkingconcepts)
+Room link: [https://tryhackme.com/room/networkingconcepts](https://tryhackme.com/room/networkingconcepts)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

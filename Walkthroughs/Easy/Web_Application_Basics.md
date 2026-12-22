@@ -16,7 +16,8 @@ Description:
 Learn the basics of web applications: HTTP, URLs, request methods, response codes, and headers.
 ```
 
-Room link: [https://tryhackme.com/room/webapplicationbasics](https://tryhackme.com/room/webapplicationbasics)
+Room link: [https://tryhackme.com/room/webapplicationbasics](https://tryhackme.com/room/webapplicationbasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

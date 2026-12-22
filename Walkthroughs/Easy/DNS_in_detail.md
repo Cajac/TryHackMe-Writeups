@@ -16,7 +16,8 @@ Description:
 Learn how DNS works and how it helps you access internet services.
 ```
 
-Room link: [https://tryhackme.com/room/dnsindetail](https://tryhackme.com/room/dnsindetail)
+Room link: [https://tryhackme.com/room/dnsindetail](https://tryhackme.com/room/dnsindetail)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

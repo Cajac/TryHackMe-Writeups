@@ -16,7 +16,8 @@ Description:
 Learn how to detect and exploit XSS vulnerabilities, giving you control of other visitor's browsers.
 ```
 
-Room link: [https://tryhackme.com/room/xss](https://tryhackme.com/room/xss)
+Room link: [https://tryhackme.com/room/xss](https://tryhackme.com/room/xss)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

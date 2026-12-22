@@ -16,7 +16,8 @@ Description:
 Learn to efficiently enumerate a linux machine and identify possible weaknesses
 ```
 
-Room link: [https://tryhackme.com/room/lle](https://tryhackme.com/room/lle)
+Room link: [https://tryhackme.com/room/lle](https://tryhackme.com/room/lle)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

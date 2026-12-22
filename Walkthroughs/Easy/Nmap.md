@@ -16,7 +16,8 @@ Description:
 An in depth look at scanning with Nmap, a powerful network scanning tool.
 ```
 
-Room link: [https://tryhackme.com/room/furthernmap](https://tryhackme.com/room/furthernmap)
+Room link: [https://tryhackme.com/room/furthernmap](https://tryhackme.com/room/furthernmap)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

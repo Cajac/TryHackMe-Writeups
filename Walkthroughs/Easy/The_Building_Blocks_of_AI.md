@@ -16,7 +16,8 @@ Description:
 Learn how AI, ML, neural networks, and LLMs actually work, from the ground up.
 ```
 
-Room link: [https://tryhackme.com/room/aimlsecuritythreats](https://tryhackme.com/room/aimlsecuritythreats)
+Room link: [https://tryhackme.com/room/aimlsecuritythreats](https://tryhackme.com/room/aimlsecuritythreats)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 
