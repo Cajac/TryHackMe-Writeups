@@ -133,6 +133,10 @@ Notes:
 
 ## Fundamentals
 
+- [Client-Server Basics](Client-Server_Basics.md)
+- [Cloud Computing Fundamentals](Cloud_Computing_Fundamentals.md)
+- [Cold Boot](Cold_Boot.md)
+- [Computer Types](Computer_Types.md)
 - [CyberChef: The Basics](CyberChef_The_Basics.md)
 - [Linux Shells](Linux_Shells.md)
 - [Search Skills](Search_Skills.md)
