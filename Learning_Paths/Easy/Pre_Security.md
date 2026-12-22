@@ -20,6 +20,14 @@ Web link: [https://tryhackme.com/path/outline/presecurity](https://tryhackme.com
 - [Defensive Security Intro](../../Walkthroughs/Easy/Defensive_Security_Intro.md)
 - [Careers in Cyber](../../Walkthroughs/Info/Careers_in_Cyber.md)
 
+### Computer Fundamentals
+
+- [Inside a Computer System](../../Walkthroughs/Easy/Cold_Boot.md)
+- [Computer Types](../../Walkthroughs/Easy/Computer_Types.md)
+- [Client-Server Basics](../../Walkthroughs/Easy/Client-Server_Basics.md)
+- [Virtualization Basics](../../Walkthroughs/Easy/Virtualization_Basics.md)
+- [Cloud Computing Fundamentals](../../Walkthroughs/Easy/Cloud_Computing_Fundamentals.md)
+
 ### Network Fundamentals
 
 - [What is Networking?](../../Walkthroughs/Info/What_is_Networking.md)
