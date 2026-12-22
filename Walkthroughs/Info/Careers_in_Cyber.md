@@ -16,7 +16,8 @@ Description:
 Learn about the different careers in cyber security.
 ```
 
-Room link: [https://tryhackme.com/room/careersincyber](https://tryhackme.com/room/careersincyber)
+Room link: [https://tryhackme.com/room/careersincyber](https://tryhackme.com/room/careersincyber)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

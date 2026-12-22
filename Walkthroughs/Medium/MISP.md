@@ -16,7 +16,8 @@ Description:
 Walkthrough on the use of MISP as a Threat Sharing Platform
 ```
 
-Room link: [https://tryhackme.com/room/misp](https://tryhackme.com/room/misp)
+Room link: [https://tryhackme.com/room/misp](https://tryhackme.com/room/misp)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

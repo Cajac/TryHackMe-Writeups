@@ -17,7 +17,8 @@ Learn how to leverage Nmap for service and OS detection, use Nmap Scripting Engi
 and save the results.
 ```
 
-Room link: [https://tryhackme.com/room/nmap04](https://tryhackme.com/room/nmap04)
+Room link: [https://tryhackme.com/room/nmap04](https://tryhackme.com/room/nmap04)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

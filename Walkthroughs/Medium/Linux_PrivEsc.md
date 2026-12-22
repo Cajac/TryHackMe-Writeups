@@ -18,7 +18,8 @@ with multiple ways to get root! SSH is available.
 Credentials: user:password321
 ```
 
-Room link: [https://tryhackme.com/room/linuxprivesc](https://tryhackme.com/room/linuxprivesc)
+Room link: [https://tryhackme.com/room/linuxprivesc](https://tryhackme.com/room/linuxprivesc)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

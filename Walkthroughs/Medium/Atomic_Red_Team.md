@@ -16,7 +16,8 @@ Description:
 Leveraging the Atomic Red Team Framework to strengthen the Security Operations' detection capabilities.
 ```
 
-Room link: [https://tryhackme.com/room/atomicredteam](https://tryhackme.com/room/atomicredteam)
+Room link: [https://tryhackme.com/room/atomicredteam](https://tryhackme.com/room/atomicredteam)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

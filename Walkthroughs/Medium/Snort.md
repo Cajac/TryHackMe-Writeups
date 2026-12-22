@@ -17,7 +17,8 @@ Learn how to use Snort to detect real-time threats, analyse recorded traffic fil
 identify anomalies.
 ```
 
-Room link: [https://tryhackme.com/room/snort](https://tryhackme.com/room/snort)
+Room link: [https://tryhackme.com/room/snort](https://tryhackme.com/room/snort)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -17,7 +17,8 @@ Continue your learning Linux journey with part two. You will be learning how to 
 Linux machine using SSH, how to advance your commands, file system interaction.
 ```
 
-Room link: [https://tryhackme.com/room/linuxfundamentalspart2](https://tryhackme.com/room/linuxfundamentalspart2)
+Room link: [https://tryhackme.com/room/linuxfundamentalspart2](https://tryhackme.com/room/linuxfundamentalspart2)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -17,7 +17,8 @@ Students will learn how to escalate privileges using a very vulnerable Windows 7
 Your credentials are user:password321
 ```
 
-Room link: [https://tryhackme.com/room/windowsprivescarena](https://tryhackme.com/room/windowsprivescarena)
+Room link: [https://tryhackme.com/room/windowsprivescarena](https://tryhackme.com/room/windowsprivescarena)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

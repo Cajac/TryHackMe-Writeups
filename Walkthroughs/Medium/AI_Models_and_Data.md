@@ -16,7 +16,8 @@ Description:
 Explore how data is fundamental to AI security, and the models which power it.
 ```
 
-Room link: [https://tryhackme.com/room/aimodelsdata](https://tryhackme.com/room/aimodelsdata)
+Room link: [https://tryhackme.com/room/aimodelsdata](https://tryhackme.com/room/aimodelsdata)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

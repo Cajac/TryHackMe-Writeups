@@ -16,7 +16,8 @@ Description:
 Begin learning the fundamentals of computer networking in this bite-sized and interactive module.
 ```
 
-Room link: [https://tryhackme.com/room/whatisnetworking](https://tryhackme.com/room/whatisnetworking)
+Room link: [https://tryhackme.com/room/whatisnetworking](https://tryhackme.com/room/whatisnetworking)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

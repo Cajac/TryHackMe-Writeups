@@ -17,7 +17,8 @@ In part 1 of the Windows Fundamentals module, we'll start our journey learning a
 the NTFS file system, UAC, the Control Panel, and more.
 ```
 
-Room link: [https://tryhackme.com/room/windowsfundamentals1xbx](https://tryhackme.com/room/windowsfundamentals1xbx)
+Room link: [https://tryhackme.com/room/windowsfundamentals1xbx](https://tryhackme.com/room/windowsfundamentals1xbx)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Provide an understanding of the OpenCTI Project
 ```
 
-Room link: [https://tryhackme.com/room/loglesshunt](https://tryhackme.com/room/loglesshunt)
+Room link: [https://tryhackme.com/room/loglesshunt](https://tryhackme.com/room/loglesshunt)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

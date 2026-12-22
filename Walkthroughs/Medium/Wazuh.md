@@ -17,7 +17,8 @@ Wazuh is a free, open source and enterprise-ready security monitoring solution f
 detection, integrity monitoring.
 ```
 
-Room link: [https://tryhackme.com/room/wazuhct](https://tryhackme.com/room/wazuhct)
+Room link: [https://tryhackme.com/room/wazuhct](https://tryhackme.com/room/wazuhct)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

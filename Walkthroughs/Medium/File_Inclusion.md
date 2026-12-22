@@ -17,7 +17,8 @@ This room introduces file inclusion vulnerabilities, including Local File Inclus
 Remote File Inclusion (RFI), and directory traversal.
 ```
 
-Room link: [https://tryhackme.com/room/fileinc](https://tryhackme.com/room/fileinc)
+Room link: [https://tryhackme.com/room/fileinc](https://tryhackme.com/room/fileinc)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

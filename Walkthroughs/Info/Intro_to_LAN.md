@@ -16,7 +16,8 @@ Description:
 Learn about some of the technologies and designs that power private networks
 ```
 
-Room link: [https://tryhackme.com/room/introtolan](https://tryhackme.com/room/introtolan)
+Room link: [https://tryhackme.com/room/introtolan](https://tryhackme.com/room/introtolan)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

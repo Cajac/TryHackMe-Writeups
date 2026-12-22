@@ -17,7 +17,8 @@ Students will learn how to escalate privileges using a very vulnerable Linux VM.
 Your credentials are TCM:Hacker123
 ```
 
-Room link: [https://tryhackme.com/room/linuxprivescarena](https://tryhackme.com/room/linuxprivescarena)
+Room link: [https://tryhackme.com/room/linuxprivescarena](https://tryhackme.com/room/linuxprivescarena)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

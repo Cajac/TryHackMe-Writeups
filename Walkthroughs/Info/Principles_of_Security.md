@@ -16,7 +16,8 @@ Description:
 Learn the principles of information security that secures data and protects systems from abuse
 ```
 
-Room link: [https://tryhackme.com/room/principlesofsecurity](https://tryhackme.com/room/principlesofsecurity)
+Room link: [https://tryhackme.com/room/principlesofsecurity](https://tryhackme.com/room/principlesofsecurity)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

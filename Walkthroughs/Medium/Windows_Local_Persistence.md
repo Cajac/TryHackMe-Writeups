@@ -16,7 +16,8 @@ Description:
 Learn the most common persistence techniques used on Windows machines.
 ```
 
-Room link: [https://tryhackme.com/room/windowslocalpersistence](https://tryhackme.com/room/windowslocalpersistence)
+Room link: [https://tryhackme.com/room/windowslocalpersistence](https://tryhackme.com/room/windowslocalpersistence)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

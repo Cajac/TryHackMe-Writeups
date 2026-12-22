@@ -16,7 +16,8 @@ Description:
 Explore how to breach and enumerate Active Directory with an authenticated account.
 ```
 
-Room link: [https://tryhackme.com/room/adauthenticatedenumeration](https://tryhackme.com/room/adauthenticatedenumeration)
+Room link: [https://tryhackme.com/room/adauthenticatedenumeration](https://tryhackme.com/room/adauthenticatedenumeration)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

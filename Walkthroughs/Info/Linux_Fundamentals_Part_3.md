@@ -16,7 +16,8 @@ Description:
 Power-up your Linux skills and get hands-on with some common utilities that you are likely to use day-to-day!
 ```
 
-Room link: [https://tryhackme.com/room/linuxfundamentalspart3](https://tryhackme.com/room/linuxfundamentalspart3)
+Room link: [https://tryhackme.com/room/linuxfundamentalspart3](https://tryhackme.com/room/linuxfundamentalspart3)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

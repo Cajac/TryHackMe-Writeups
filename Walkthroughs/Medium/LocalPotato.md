@@ -16,7 +16,8 @@ Description:
 Learn how to elevate your privileges on Windows using LocalPotato (CVE-2023-21746).
 ```
 
-Room link: [https://tryhackme.com/room/localpotato](https://tryhackme.com/room/localpotato)
+Room link: [https://tryhackme.com/room/localpotato](https://tryhackme.com/room/localpotato)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

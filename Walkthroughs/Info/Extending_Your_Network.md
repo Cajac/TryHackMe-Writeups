@@ -16,7 +16,8 @@ Description:
 Learn about some of the technologies used to extend networks out onto the Internet and the motivations for this.
 ```
 
-Room link: [https://tryhackme.com/room/extendingyournetwork](https://tryhackme.com/room/extendingyournetwork)
+Room link: [https://tryhackme.com/room/extendingyournetwork](https://tryhackme.com/room/extendingyournetwork)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

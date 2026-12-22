@@ -17,7 +17,8 @@ Learn advanced techniques such as null, FIN, Xmas, and idle (zombie) scans, spoo
 in addition to FW and IDS evasion.
 ```
 
-Room link: [https://tryhackme.com/room/nmap03](https://tryhackme.com/room/nmap03)
+Room link: [https://tryhackme.com/room/nmap03](https://tryhackme.com/room/nmap03)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

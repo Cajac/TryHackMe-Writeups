@@ -16,7 +16,8 @@ Description:
 Learn how to use Intruder to automate requests in Burp Suite.
 ```
 
-Room link: [https://tryhackme.com/room/burpsuiteintruder](https://tryhackme.com/room/burpsuiteintruder)
+Room link: [https://tryhackme.com/room/burpsuiteintruder](https://tryhackme.com/room/burpsuiteintruder)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

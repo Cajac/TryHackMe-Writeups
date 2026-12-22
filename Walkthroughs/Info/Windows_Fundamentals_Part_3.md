@@ -17,7 +17,8 @@ In part 3 of the Windows Fundamentals module, learn about the built-in Microsoft
 the device secure, such as Windows Updates, Windows Security, BitLocker, and more...
 ```
 
-Room link: [https://tryhackme.com/room/windowsfundamentals3xzx](https://tryhackme.com/room/windowsfundamentals3xzx)
+Room link: [https://tryhackme.com/room/windowsfundamentals3xzx](https://tryhackme.com/room/windowsfundamentals3xzx)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

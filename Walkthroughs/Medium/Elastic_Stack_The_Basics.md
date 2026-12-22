@@ -16,7 +16,8 @@ Description:
 Understand how SOC analysts use the Elastic Stack (ELK) for log investigations.
 ```
 
-Room link: [https://tryhackme.com/room/investigatingwithelk101](https://tryhackme.com/room/investigatingwithelk101)
+Room link: [https://tryhackme.com/room/investigatingwithelk101](https://tryhackme.com/room/investigatingwithelk101)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

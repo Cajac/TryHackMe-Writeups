@@ -16,7 +16,8 @@ Description:
 Learn and practice log investigation, pcap analysis and threat hunting with Brim.
 ```
 
-Room link: [https://tryhackme.com/room/brim](https://tryhackme.com/room/brim)
+Room link: [https://tryhackme.com/room/brim](https://tryhackme.com/room/brim)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

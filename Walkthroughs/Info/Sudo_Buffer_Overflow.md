@@ -16,7 +16,8 @@ Description:
 A tutorial room exploring CVE-2019-18634 in the Unix Sudo Program. Room Two in the SudoVulns Series
 ```
 
-Room link: [https://tryhackme.com/room/sudovulnsbof](https://tryhackme.com/room/sudovulnsbof)
+Room link: [https://tryhackme.com/room/sudovulnsbof](https://tryhackme.com/room/sudovulnsbof)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

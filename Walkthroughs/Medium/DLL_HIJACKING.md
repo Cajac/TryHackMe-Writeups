@@ -16,7 +16,8 @@ Description:
 DLL HIJACKING with Invoke-PrintDemon
 ```
 
-Room link: [https://tryhackme.com/room/dllhijacking](https://tryhackme.com/room/dllhijacking)
+Room link: [https://tryhackme.com/room/dllhijacking](https://tryhackme.com/room/dllhijacking)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

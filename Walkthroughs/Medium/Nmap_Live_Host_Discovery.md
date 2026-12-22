@@ -16,7 +16,8 @@ Description:
 Learn how to use Nmap to discover live hosts using ARP scan, ICMP scan, and TCP/UDP ping scan.
 ```
 
-Room link: [https://tryhackme.com/room/nmap01](https://tryhackme.com/room/nmap01)
+Room link: [https://tryhackme.com/room/nmap01](https://tryhackme.com/room/nmap01)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

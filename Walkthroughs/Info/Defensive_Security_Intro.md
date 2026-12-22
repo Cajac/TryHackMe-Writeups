@@ -16,7 +16,8 @@ Description:
 Introducing defensive security, where you will protect FakeBank from an ongoing attack.
 ```
 
-Room link: [https://tryhackme.com/room/defensivesecurityintroez](https://tryhackme.com/room/defensivesecurityintroez)
+Room link: [https://tryhackme.com/room/defensivesecurityintroez](https://tryhackme.com/room/defensivesecurityintroez)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Learn the fundamentals of Windows privilege escalation techniques.
 ```
 
-Room link: [https://tryhackme.com/room/windowsprivesc20](https://tryhackme.com/room/windowsprivesc20)
+Room link: [https://tryhackme.com/room/windowsprivesc20](https://tryhackme.com/room/windowsprivesc20)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

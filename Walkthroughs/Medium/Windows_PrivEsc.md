@@ -18,7 +18,8 @@ ways to get admin/SYSTEM! RDP is available.
 Credentials: user:password321
 ```
 
-Room link: [https://tryhackme.com/room/windows10privesc](https://tryhackme.com/room/windows10privesc)
+Room link: [https://tryhackme.com/room/windows10privesc](https://tryhackme.com/room/windows10privesc)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

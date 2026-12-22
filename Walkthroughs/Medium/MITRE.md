@@ -17,7 +17,8 @@ This room will discuss the various resources MITRE has made available for
 the cybersecurity community.
 ```
 
-Room link: [https://tryhackme.com/room/mitre](https://tryhackme.com/room/mitre)
+Room link: [https://tryhackme.com/room/mitre](https://tryhackme.com/room/mitre)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

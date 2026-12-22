@@ -16,7 +16,8 @@ Description:
 Introduction to hands-on network monitoring and threat detection with Zeek (formerly Bro).
 ```
 
-Room link: [https://tryhackme.com/room/zeekbro](https://tryhackme.com/room/zeekbro)
+Room link: [https://tryhackme.com/room/zeekbro](https://tryhackme.com/room/zeekbro)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

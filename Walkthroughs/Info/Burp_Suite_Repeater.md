@@ -16,7 +16,8 @@ Description:
 Learn how to use Repeater to duplicate requests in Burp Suite.
 ```
 
-Room link: [https://tryhackme.com/room/burpsuiterepeater](https://tryhackme.com/room/burpsuiterepeater)
+Room link: [https://tryhackme.com/room/burpsuiterepeater](https://tryhackme.com/room/burpsuiterepeater)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

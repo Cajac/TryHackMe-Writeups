@@ -16,7 +16,8 @@ Description:
 A crash course in x86 assembly to enable us in malware reverse engineering.
 ```
 
-Room link: [https://tryhackme.com/room/x86assemblycrashcourse](https://tryhackme.com/room/x86assemblycrashcourse)
+Room link: [https://tryhackme.com/room/x86assemblycrashcourse](https://tryhackme.com/room/x86assemblycrashcourse)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

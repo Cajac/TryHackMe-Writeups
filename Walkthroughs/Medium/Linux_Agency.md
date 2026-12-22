@@ -17,7 +17,8 @@ This Room will help you to sharpen your Linux Skills and help you to learn basic
 in a HITMAN theme. So, pack your briefcase and grab your SilverBallers as its gonna be a tough ride.
 ```
 
-Room link: [https://tryhackme.com/room/linuxagency](https://tryhackme.com/room/linuxagency)
+Room link: [https://tryhackme.com/room/linuxagency](https://tryhackme.com/room/linuxagency)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

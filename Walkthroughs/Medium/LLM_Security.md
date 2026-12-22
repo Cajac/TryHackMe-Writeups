@@ -16,7 +16,8 @@ Description:
 Understand LLMs as an attack surface and get an overview of LLM security threats.
 ```
 
-Room link: [https://tryhackme.com/room/llmsecurity](https://tryhackme.com/room/llmsecurity)
+Room link: [https://tryhackme.com/room/llmsecurity](https://tryhackme.com/room/llmsecurity)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

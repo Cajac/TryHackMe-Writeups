@@ -16,7 +16,8 @@ Description:
 Map AI architecture, identify OWASP/ATLAS attack surfaces, and apply secure design to trust boundaries.
 ```
 
-Room link: [https://tryhackme.com/room/securingaisystems](https://tryhackme.com/room/securingaisystems)
+Room link: [https://tryhackme.com/room/securingaisystems](https://tryhackme.com/room/securingaisystems)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

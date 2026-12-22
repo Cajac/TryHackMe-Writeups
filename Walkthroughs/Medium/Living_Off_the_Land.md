@@ -16,7 +16,8 @@ Description:
 Learn the essential concept of "Living Off the Land" in Red Team engagements.
 ```
 
-Room link: [https://tryhackme.com/room/livingofftheland](https://tryhackme.com/room/livingofftheland)
+Room link: [https://tryhackme.com/room/livingofftheland](https://tryhackme.com/room/livingofftheland)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

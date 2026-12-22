@@ -16,7 +16,8 @@ Description:
 An introduction to using Burp Suite for web application pentesting.
 ```
 
-Room link: [https://tryhackme.com/room/burpsuitebasics](https://tryhackme.com/room/burpsuitebasics)
+Room link: [https://tryhackme.com/room/burpsuitebasics](https://tryhackme.com/room/burpsuitebasics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

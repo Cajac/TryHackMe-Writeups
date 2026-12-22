@@ -16,7 +16,8 @@ Description:
 Learn and explore the Splunk's Search Processing Language.
 ```
 
-Room link: [https://tryhackme.com/room/splunkexploringspl](https://tryhackme.com/room/splunkexploringspl)
+Room link: [https://tryhackme.com/room/splunkexploringspl](https://tryhackme.com/room/splunkexploringspl)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

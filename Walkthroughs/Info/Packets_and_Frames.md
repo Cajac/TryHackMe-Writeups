@@ -16,7 +16,8 @@ Description:
 Understand how data is divided into smaller pieces and transmitted across a network to another device
 ```
 
-Room link: [https://tryhackme.com/room/packetsframes](https://tryhackme.com/room/packetsframes)
+Room link: [https://tryhackme.com/room/packetsframes](https://tryhackme.com/room/packetsframes)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

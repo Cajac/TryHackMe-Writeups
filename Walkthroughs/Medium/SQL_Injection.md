@@ -16,7 +16,8 @@ Description:
 Learn how to detect and exploit SQL Injection vulnerabilities
 ```
 
-Room link: [https://tryhackme.com/room/sqlinjectionlm](https://tryhackme.com/room/sqlinjectionlm)
+Room link: [https://tryhackme.com/room/sqlinjectionlm](https://tryhackme.com/room/sqlinjectionlm)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

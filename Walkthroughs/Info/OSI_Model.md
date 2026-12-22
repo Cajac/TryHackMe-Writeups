@@ -17,7 +17,8 @@ Learn about the fundamental networking framework that determines the various sta
 which data is handled across a network
 ```
 
-Room link: [https://tryhackme.com/room/osimodelzi](https://tryhackme.com/room/osimodelzi)
+Room link: [https://tryhackme.com/room/osimodelzi](https://tryhackme.com/room/osimodelzi)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

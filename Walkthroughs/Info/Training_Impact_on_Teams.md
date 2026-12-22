@@ -16,7 +16,8 @@ Description:
 Discover the impact of training on teams and organisations.
 ```
 
-Room link: [https://tryhackme.com/room/training](https://tryhackme.com/room/training)
+Room link: [https://tryhackme.com/room/training](https://tryhackme.com/room/training)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Take your TShark skills to the next level by implementing Wireshark functionalities in the CLI.
 ```
 
-Room link: [https://tryhackme.com/room/wiresharktrafficanalysis](https://tryhackme.com/room/wiresharktrafficanalysis)
+Room link: [https://tryhackme.com/room/wiresharktrafficanalysis](https://tryhackme.com/room/wiresharktrafficanalysis)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

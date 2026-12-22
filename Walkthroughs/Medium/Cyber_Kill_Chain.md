@@ -16,7 +16,8 @@ Description:
 Explore the Cyber Kill Chain by Lockheed Martin.
 ```
 
-Room link: [https://tryhackme.com/room/cyberkillchain](https://tryhackme.com/room/cyberkillchain)
+Room link: [https://tryhackme.com/room/cyberkillchain](https://tryhackme.com/room/cyberkillchain)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

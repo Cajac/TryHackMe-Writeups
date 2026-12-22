@@ -16,7 +16,8 @@ Description:
 Explore AI DFIR and learn how it boosts your investigation capabilities.
 ```
 
-Room link: [https://tryhackme.com/room/aiforensics](https://tryhackme.com/room/aiforensics)
+Room link: [https://tryhackme.com/room/aiforensics](https://tryhackme.com/room/aiforensics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

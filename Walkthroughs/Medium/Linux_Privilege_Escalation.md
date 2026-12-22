@@ -17,7 +17,8 @@ Learn the fundamentals of Linux privilege escalation. From enumeration to exploi
 hands-on with over 8 different privilege escalation techniques.
 ```
 
-Room link: [https://tryhackme.com/room/linprivesc](https://tryhackme.com/room/linprivesc)
+Room link: [https://tryhackme.com/room/linprivesc](https://tryhackme.com/room/linprivesc)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

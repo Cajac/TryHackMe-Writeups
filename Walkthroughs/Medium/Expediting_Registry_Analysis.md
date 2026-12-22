@@ -16,7 +16,8 @@ Description:
 This room explores different tools used to expedite analysis of registry data during investigation.
 ```
 
-Room link: [https://tryhackme.com/room/expregistryforensics](https://tryhackme.com/room/expregistryforensics)
+Room link: [https://tryhackme.com/room/expregistryforensics](https://tryhackme.com/room/expregistryforensics)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

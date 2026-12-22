@@ -16,7 +16,8 @@ Description:
 Perform detailed Static Analysis on malicious documents.
 ```
 
-Room link: [https://tryhackme.com/room/maldoc](https://tryhackme.com/room/maldoc)
+Room link: [https://tryhackme.com/room/maldoc](https://tryhackme.com/room/maldoc)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

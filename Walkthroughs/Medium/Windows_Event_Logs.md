@@ -16,7 +16,8 @@ Description:
 Introduction to Windows Event Logs and the tools to query them.
 ```
 
-Room link: [https://tryhackme.com/room/windowseventlogs](https://tryhackme.com/room/windowseventlogs)
+Room link: [https://tryhackme.com/room/windowseventlogs](https://tryhackme.com/room/windowseventlogs)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

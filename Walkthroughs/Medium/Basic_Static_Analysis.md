@@ -16,7 +16,8 @@ Description:
 Learn basic malware analysis techniques without running the malware.
 ```
 
-Room link: [https://tryhackme.com/room/staticanalysis1](https://tryhackme.com/room/staticanalysis1)
+Room link: [https://tryhackme.com/room/staticanalysis1](https://tryhackme.com/room/staticanalysis1)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

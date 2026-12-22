@@ -16,7 +16,8 @@ Description:
 Learn how to use Redline to perform memory analysis and to scan for IOCs on an endpoint.
 ```
 
-Room link: [https://tryhackme.com/room/btredlinejoxr3d](https://tryhackme.com/room/btredlinejoxr3d)
+Room link: [https://tryhackme.com/room/btredlinejoxr3d](https://tryhackme.com/room/btredlinejoxr3d)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

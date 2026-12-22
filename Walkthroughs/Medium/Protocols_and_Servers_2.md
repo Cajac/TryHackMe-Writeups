@@ -17,7 +17,8 @@ Learn about attacks against passwords and cleartext traffic; explore options for
 via SSH and SSL/TLS.
 ```
 
-Room link: [https://tryhackme.com/room/protocolsandservers2](https://tryhackme.com/room/protocolsandservers2)
+Room link: [https://tryhackme.com/room/protocolsandservers2](https://tryhackme.com/room/protocolsandservers2)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

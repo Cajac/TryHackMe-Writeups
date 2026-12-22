@@ -17,7 +17,8 @@ In part 2 of the Windows Fundamentals module, discover more about System Configu
 Resource Monitoring, the Windows Registry and more.
 ```
 
-Room link: [https://tryhackme.com/room/windowsfundamentals2x0x](https://tryhackme.com/room/windowsfundamentals2x0x)
+Room link: [https://tryhackme.com/room/windowsfundamentals2x0x](https://tryhackme.com/room/windowsfundamentals2x0x)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

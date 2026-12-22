@@ -16,7 +16,8 @@ Description:
 Learn the basics of traffic analysis with Wireshark and how to find anomalies on your network!
 ```
 
-Room link: [https://tryhackme.com/room/wiresharktrafficanalysis](https://tryhackme.com/room/wiresharktrafficanalysis)
+Room link: [https://tryhackme.com/room/wiresharktrafficanalysis](https://tryhackme.com/room/wiresharktrafficanalysis)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 
