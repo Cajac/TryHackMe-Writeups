@@ -1,4 +1,4 @@
-# Writeups for TryHackMe
+# Cajac's Writeups for TryHackMe
 
 ![TryHackMe Logo](TryHackMe_logo.png)
 
@@ -138,7 +138,7 @@ Answers for walktroughs are usually provided unless they are flag-like.
 
 ## Support my work
 
-If you appreciate this repository and learn from it, please consider [giving it a star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) to support me and spread the word.
+If you appreciate this repository and learn from it, please consider [giving it a star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) to support [me](https://tryhackme.com/p/Cajac) and spread the word.
 
 ## Language disclaimer
 
