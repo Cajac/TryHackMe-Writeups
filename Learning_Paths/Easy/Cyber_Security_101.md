@@ -116,3 +116,9 @@ Web link: [https://tryhackme.com/path/outline/cybersecurity101](https://tryhackm
 - [Security Principles](../../Walkthroughs/Easy/Security_Principles.md)
 - [Careers in Cyber](../../Walkthroughs/Info/Careers_in_Cyber.md)
 - [Training Impact on Teams](../../Walkthroughs/Info/Training_Impact_on_Teams.md)
+
+## OWASP Top 10 (2025)
+
+- [OWASP Top 10 2025: IAAA Failures](../../Walkthroughs/Easy/OWASP_Top_10_2025-IAAA_Failures.md)
+- [OWASP Top 10 2025: Application Design Flaws](../../Walkthroughs/Easy/OWASP_Top_10_2025-Application_Design_Flaws.md)
+- [OWASP Top 10 2025: Insecure Data Handling](../../Walkthroughs/Easy/OWASP_Top_10_2025-Insecure_Data_Handling.md)
