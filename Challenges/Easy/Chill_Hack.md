@@ -16,7 +16,8 @@ Description:
 Easy level CTF. Capture the flags and have fun!
 ```
 
-Room link: [https://tryhackme.com/room/chillhack](https://tryhackme.com/room/chillhack)
+Room link: [https://tryhackme.com/room/chillhack](https://tryhackme.com/room/chillhack)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 VulnNet Entertainment quickly deployed another management instance on their very broad network...
 ```
 
-Room link: [https://tryhackme.com/room/vulnnetroasted](https://tryhackme.com/room/vulnnetroasted)
+Room link: [https://tryhackme.com/room/vulnnetroasted](https://tryhackme.com/room/vulnnetroasted)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

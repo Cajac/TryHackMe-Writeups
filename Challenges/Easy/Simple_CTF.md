@@ -16,7 +16,8 @@ Description:
 Beginner level ctf
 ```
 
-Room link: [https://tryhackme.com/r/room/easyctf](https://tryhackme.com/r/room/easyctf)
+Room link: [https://tryhackme.com/r/room/easyctf](https://tryhackme.com/r/room/easyctf)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

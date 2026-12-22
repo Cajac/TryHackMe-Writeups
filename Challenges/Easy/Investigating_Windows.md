@@ -17,7 +17,8 @@ A windows machine has been hacked, its your job to go investigate this windows m
 and find clues to what the hacker might have done.
 ```
 
-Room link: [https://tryhackme.com/r/room/investigatingwindows](https://tryhackme.com/r/room/investigatingwindows)
+Room link: [https://tryhackme.com/r/room/investigatingwindows](https://tryhackme.com/r/room/investigatingwindows)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

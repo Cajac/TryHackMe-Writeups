@@ -17,7 +17,8 @@ Practice how to exploit a weak RSA implementation to recover the private key and
 a ransomware-encrypted files.
 ```
 
-Room link: [https://tryhackme.com/room/hfb1darkmatter](https://tryhackme.com/room/hfb1darkmatter)
+Room link: [https://tryhackme.com/room/hfb1darkmatter](https://tryhackme.com/room/hfb1darkmatter)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

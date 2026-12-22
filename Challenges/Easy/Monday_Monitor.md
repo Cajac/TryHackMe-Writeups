@@ -16,7 +16,8 @@ Description:
 Ready to test Swiftspend's endpoint monitoring?
 ```
 
-Room link: [https://tryhackme.com/room/mondaymonitor](https://tryhackme.com/room/mondaymonitor)
+Room link: [https://tryhackme.com/room/mondaymonitor](https://tryhackme.com/room/mondaymonitor)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Perform digital forensics on a network capture to recover footage from a camera.
 ```
 
-Room link: [https://tryhackme.com/room/securityfootage](https://tryhackme.com/room/securityfootage)
+Room link: [https://tryhackme.com/room/securityfootage](https://tryhackme.com/room/securityfootage)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

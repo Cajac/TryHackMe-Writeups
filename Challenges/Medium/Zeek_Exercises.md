@@ -16,7 +16,8 @@ Description:
 Put your Zeek skills into practice and analyse network traffic.
 ```
 
-Room link: [https://tryhackme.com/room/zeekbroexercises](https://tryhackme.com/room/zeekbroexercises)
+Room link: [https://tryhackme.com/room/zeekbroexercises](https://tryhackme.com/room/zeekbroexercises)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

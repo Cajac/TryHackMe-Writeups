@@ -16,7 +16,8 @@ Description:
 Hack this machine and get the flag. There are lots of hints along the way and is perfect for beginners!
 ```
 
-Room link: [https://tryhackme.com/room/ctf](https://tryhackme.com/room/ctf)
+Room link: [https://tryhackme.com/room/ctf](https://tryhackme.com/room/ctf)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -17,7 +17,8 @@ In the previous challenge you performed a brief analysis. Within this challenge,
 you will take a deeper dive into the attack.
 ```
 
-Room link: [https://tryhackme.com/room/investigatingwindows2](https://tryhackme.com/room/investigatingwindows2)
+Room link: [https://tryhackme.com/room/investigatingwindows2](https://tryhackme.com/room/investigatingwindows2)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

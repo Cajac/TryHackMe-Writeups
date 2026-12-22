@@ -17,7 +17,8 @@ Step into the shoes of a Cyber Threat Intelligence Analyst and put your investig
 skills to the test.
 ```
 
-Room link: [https://tryhackme.com/room/fridayovertime](https://tryhackme.com/room/fridayovertime)
+Room link: [https://tryhackme.com/room/fridayovertime](https://tryhackme.com/room/fridayovertime)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

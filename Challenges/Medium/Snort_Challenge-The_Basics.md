@@ -16,7 +16,8 @@ Description:
 Put your snort skills into practice and write snort rules to analyse live capture network traffic.
 ```
 
-Room link: [https://tryhackme.com/room/snortchallenges1](https://tryhackme.com/room/snortchallenges1)
+Room link: [https://tryhackme.com/room/snortchallenges1](https://tryhackme.com/room/snortchallenges1)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Intermediate level CTF
 ```
 
-Room link: [https://tryhackme.com/room/boilerctf2](https://tryhackme.com/room/boilerctf2)
+Room link: [https://tryhackme.com/room/boilerctf2](https://tryhackme.com/room/boilerctf2)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

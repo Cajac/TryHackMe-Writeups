@@ -16,7 +16,8 @@ Description:
 Will you be consumed by Madness?
 ```
 
-Room link: [https://tryhackme.com/r/room/madness](https://tryhackme.com/r/room/madness)
+Room link: [https://tryhackme.com/r/room/madness](https://tryhackme.com/r/room/madness)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 This room teaches the basics of x86-64 assembly language
 ```
 
-Room link: [https://tryhackme.com/room/introtox8664](https://tryhackme.com/room/introtox8664)
+Room link: [https://tryhackme.com/room/introtox8664](https://tryhackme.com/room/introtox8664)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

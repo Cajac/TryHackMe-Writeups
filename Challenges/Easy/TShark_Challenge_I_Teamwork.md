@@ -16,7 +16,8 @@ Description:
 Put your TShark skills into practice and analyse some network traffic.
 ```
 
-Room link: [https://tryhackme.com/room/tsharkchallengesone](https://tryhackme.com/room/tsharkchallengesone)
+Room link: [https://tryhackme.com/room/tsharkchallengesone](https://tryhackme.com/room/tsharkchallengesone)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

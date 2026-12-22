@@ -16,7 +16,8 @@ Description:
 Cracking hashes challenges
 ```
 
-Room link: [https://tryhackme.com/r/room/crackthehash](https://tryhackme.com/r/room/crackthehash)
+Room link: [https://tryhackme.com/r/room/crackthehash](https://tryhackme.com/r/room/crackthehash)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 
@@ -412,7 +413,7 @@ Stopped: Sat Sep 12 11:04:56 2020
 
 Plaintext password: `n<REDACTED>i`
 
-#### Hash: $6$aReallyHardSalt$6WKUTqzq.UQQmrm0p/T7MPpMbGNnzXPMAXi4bJMl9be.cfi3/qxIf.hsGpS41BqMhSrHVXgMpdjS6xeKZAs02.
+#### Hash: $6$aReallyHardSalt$6WKUTqzq.UQQmrm0p/T7MPpMbGNnzXPMAXi4bJMl9be.cfi3/qxIf.hsGpS41BqMhSrHVXgMpdjS6xeKZAs02
 
 Given salt: aReallyHardSalt
 

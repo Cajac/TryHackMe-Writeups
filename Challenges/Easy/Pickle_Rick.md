@@ -16,7 +16,8 @@ Description:
 A Rick and Morty CTF. Help turn Rick back into a human!
 ```
 
-Room link: [https://tryhackme.com/room/picklerick](https://tryhackme.com/room/picklerick)
+Room link: [https://tryhackme.com/room/picklerick](https://tryhackme.com/room/picklerick)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

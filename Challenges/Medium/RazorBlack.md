@@ -16,7 +16,8 @@ Description:
 These guys call themselves hackers. Can you show them who's the boss ??
 ```
 
-Room link: [https://tryhackme.com/room/raz0rblack](https://tryhackme.com/room/raz0rblack)
+Room link: [https://tryhackme.com/room/raz0rblack](https://tryhackme.com/room/raz0rblack)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

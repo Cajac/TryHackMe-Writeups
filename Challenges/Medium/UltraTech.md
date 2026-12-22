@@ -16,7 +16,8 @@ Description:
 The basics of Penetration Testing, Enumeration, Privilege Escalation and WebApp testing
 ```
 
-Room link: [https://tryhackme.com/room/ultratech1](https://tryhackme.com/room/ultratech1)
+Room link: [https://tryhackme.com/room/ultratech1](https://tryhackme.com/room/ultratech1)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 A w1se guy 0nce said, the answer is usually as plain as day.
 ```
 
-Room link: [https://tryhackme.com/room/w1seguy](https://tryhackme.com/room/w1seguy)
+Room link: [https://tryhackme.com/room/w1seguy](https://tryhackme.com/room/w1seguy)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

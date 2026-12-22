@@ -16,7 +16,8 @@ Description:
 Can you chase a simulated adversary up the Pyramid of Pain until they finally back down?
 ```
 
-Room link: [https://tryhackme.com/room/summit](https://tryhackme.com/room/summit)
+Room link: [https://tryhackme.com/room/summit](https://tryhackme.com/room/summit)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

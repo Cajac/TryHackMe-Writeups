@@ -16,7 +16,8 @@ Description:
 Help Cage bring back his acting career and investigate the nefarious goings on of his agent!
 ```
 
-Room link: [https://tryhackme.com/room/breakoutthecage1](https://tryhackme.com/room/breakoutthecage1)
+Room link: [https://tryhackme.com/room/breakoutthecage1](https://tryhackme.com/room/breakoutthecage1)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

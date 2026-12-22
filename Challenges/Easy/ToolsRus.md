@@ -26,7 +26,8 @@ This room will introduce you to the following tools:
 If you are stuck at any point, each tool has a respective room or module.
 ```
 
-Room link: [https://tryhackme.com/r/room/toolsrus](https://tryhackme.com/r/room/toolsrus)
+Room link: [https://tryhackme.com/r/room/toolsrus](https://tryhackme.com/r/room/toolsrus)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

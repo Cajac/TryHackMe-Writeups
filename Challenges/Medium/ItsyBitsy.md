@@ -16,7 +16,8 @@ Description:
 Put your ELK knowledge together and investigate an incident.
 ```
 
-Room link: [https://tryhackme.com/room/itsybitsy](https://tryhackme.com/room/itsybitsy)
+Room link: [https://tryhackme.com/room/itsybitsy](https://tryhackme.com/room/itsybitsy)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

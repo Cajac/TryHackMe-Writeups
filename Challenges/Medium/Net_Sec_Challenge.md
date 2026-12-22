@@ -16,7 +16,8 @@ Description:
 Practice the skills you have learned in the Network Security module.
 ```
 
-Room link: [https://tryhackme.com/room/netsecchallenge](https://tryhackme.com/room/netsecchallenge)
+Room link: [https://tryhackme.com/room/netsecchallenge](https://tryhackme.com/room/netsecchallenge)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

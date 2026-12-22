@@ -16,7 +16,8 @@ Description:
 A beginner level security challenge
 ```
 
-Room link: [https://tryhackme.com/room/lianyu](https://tryhackme.com/room/lianyu)
+Room link: [https://tryhackme.com/room/lianyu](https://tryhackme.com/room/lianyu)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

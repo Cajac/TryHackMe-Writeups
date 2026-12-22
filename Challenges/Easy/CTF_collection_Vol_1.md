@@ -16,7 +16,8 @@ Description:
 Sharpening up your CTF skill with the collection. The first volume is designed for beginner.
 ```
 
-Room link: [https://tryhackme.com/r/room/ctfcollectionvol1](https://tryhackme.com/r/room/ctfcollectionvol1)
+Room link: [https://tryhackme.com/r/room/ctfcollectionvol1](https://tryhackme.com/r/room/ctfcollectionvol1)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

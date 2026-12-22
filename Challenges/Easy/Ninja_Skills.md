@@ -16,7 +16,8 @@ Description:
 Practise your Linux skills and complete the challenges.
 ```
 
-Room link: [https://tryhackme.com/r/room/ninjaskills](https://tryhackme.com/r/room/ninjaskills)
+Room link: [https://tryhackme.com/r/room/ninjaskills](https://tryhackme.com/r/room/ninjaskills)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

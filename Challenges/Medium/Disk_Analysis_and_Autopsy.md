@@ -16,7 +16,8 @@ Description:
 Ready for a challenge? Use Autopsy to investigate artifacts from a disk image.
 ```
 
-Room link: [https://tryhackme.com/room/autopsy2ze0](https://tryhackme.com/room/autopsy2ze0)
+Room link: [https://tryhackme.com/room/autopsy2ze0](https://tryhackme.com/room/autopsy2ze0)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

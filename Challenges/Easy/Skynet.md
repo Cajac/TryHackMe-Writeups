@@ -16,7 +16,8 @@ Description:
 A vulnerable Terminator themed Linux machine.
 ```
 
-Room link: [https://tryhackme.com/room/skynet](https://tryhackme.com/room/skynet)
+Room link: [https://tryhackme.com/room/skynet](https://tryhackme.com/room/skynet)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

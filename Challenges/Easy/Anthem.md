@@ -16,7 +16,8 @@ Description:
 Exploit a Windows machine in this beginner level challenge.
 ```
 
-Room link: [https://tryhackme.com/room/anthem](https://tryhackme.com/room/anthem)
+Room link: [https://tryhackme.com/room/anthem](https://tryhackme.com/room/anthem)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

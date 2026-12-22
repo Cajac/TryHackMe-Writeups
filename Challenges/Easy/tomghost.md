@@ -16,7 +16,8 @@ Description:
 Identify recent vulnerabilities to try exploit the system or read files that you should not have access to.
 ```
 
-Room link: [https://tryhackme.com/room/tomghost](https://tryhackme.com/room/tomghost)
+Room link: [https://tryhackme.com/room/tomghost](https://tryhackme.com/room/tomghost)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

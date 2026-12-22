@@ -16,7 +16,8 @@ Description:
 Put your snort skills into practice and defend against a live attack
 ```
 
-Room link: [https://tryhackme.com/room/snortchallenges2](https://tryhackme.com/room/snortchallenges2)
+Room link: [https://tryhackme.com/room/snortchallenges2](https://tryhackme.com/room/snortchallenges2)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

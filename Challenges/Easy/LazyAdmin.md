@@ -16,7 +16,8 @@ Description:
 Easy linux machine to practice your skills
 ```
 
-Room link: [https://tryhackme.com/r/room/lazyadmin](https://tryhackme.com/r/room/lazyadmin)
+Room link: [https://tryhackme.com/r/room/lazyadmin](https://tryhackme.com/r/room/lazyadmin)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

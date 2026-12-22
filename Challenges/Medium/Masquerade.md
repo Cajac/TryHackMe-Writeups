@@ -16,7 +16,8 @@ Description:
 Our company may have been compromised, we need your help ASAP.
 ```
 
-Room link: [https://tryhackme.com/room/masquerade](https://tryhackme.com/room/masquerade)
+Room link: [https://tryhackme.com/room/masquerade](https://tryhackme.com/room/masquerade)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

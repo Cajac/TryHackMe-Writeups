@@ -16,7 +16,8 @@ Description:
 You found a secret server located under the deep sea. Your task is to hack inside the server and reveal the truth.
 ```
 
-Room link: [https://tryhackme.com/r/room/agentsudoctf](https://tryhackme.com/r/room/agentsudoctf)
+Room link: [https://tryhackme.com/r/room/agentsudoctf](https://tryhackme.com/r/room/agentsudoctf)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

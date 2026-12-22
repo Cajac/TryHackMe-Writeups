@@ -16,7 +16,8 @@ Description:
 Can you exfiltrate the root flag?
 ```
 
-Room link: [https://tryhackme.com/r/room/wgelctf](https://tryhackme.com/r/room/wgelctf)
+Room link: [https://tryhackme.com/r/room/wgelctf](https://tryhackme.com/r/room/wgelctf)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

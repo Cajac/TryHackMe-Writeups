@@ -16,7 +16,8 @@ Description:
 SSL issues are still lurking in the wild! Can you exploit this web servers OpenSSL?
 ```
 
-Room link: [https://tryhackme.com/r/room/heartbleed](https://tryhackme.com/r/room/heartbleed)
+Room link: [https://tryhackme.com/r/room/heartbleed](https://tryhackme.com/r/room/heartbleed)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

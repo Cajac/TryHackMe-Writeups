@@ -16,7 +16,8 @@ Description:
 Learn how to use a Java Serialisation attack in this boot-to-root
 ```
 
-Room link: [https://tryhackme.com/room/tonythetiger](https://tryhackme.com/room/tonythetiger)
+Room link: [https://tryhackme.com/room/tonythetiger](https://tryhackme.com/room/tonythetiger)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

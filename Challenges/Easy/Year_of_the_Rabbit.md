@@ -16,7 +16,8 @@ Description:
 Time to enter the warren...
 ```
 
-Room link: [https://tryhackme.com/room/yearoftherabbit](https://tryhackme.com/room/yearoftherabbit)
+Room link: [https://tryhackme.com/room/yearoftherabbit](https://tryhackme.com/room/yearoftherabbit)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

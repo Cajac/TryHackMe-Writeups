@@ -16,7 +16,8 @@ Description:
 Boot-to-root originally designed for Securi-Tay 2020
 ```
 
-Room link: [https://tryhackme.com/room/jackofalltrades](https://tryhackme.com/room/jackofalltrades)
+Room link: [https://tryhackme.com/room/jackofalltrades](https://tryhackme.com/room/jackofalltrades)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

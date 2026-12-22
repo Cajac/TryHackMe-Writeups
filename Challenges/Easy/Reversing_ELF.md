@@ -16,7 +16,8 @@ Description:
 Room for beginner Reverse Engineering CTF players
 ```
 
-Room link: [https://tryhackme.com/r/room/reverselfiles](https://tryhackme.com/r/room/reverselfiles)
+Room link: [https://tryhackme.com/r/room/reverselfiles](https://tryhackme.com/r/room/reverselfiles)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

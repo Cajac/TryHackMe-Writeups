@@ -17,7 +17,8 @@ Find the artifacts resident on the endpoint and sift through captured data to de
 what type attack occurred on the endpoint.
 ```
 
-Room link: [https://tryhackme.com/room/investigatingwindows3](https://tryhackme.com/room/investigatingwindows3)
+Room link: [https://tryhackme.com/room/investigatingwindows3](https://tryhackme.com/room/investigatingwindows3)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

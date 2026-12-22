@@ -16,7 +16,8 @@ Description:
 A new start-up has a few issues with their web server.
 ```
 
-Room link: [https://tryhackme.com/r/room/ignite](https://tryhackme.com/r/room/ignite)
+Room link: [https://tryhackme.com/r/room/ignite](https://tryhackme.com/r/room/ignite)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

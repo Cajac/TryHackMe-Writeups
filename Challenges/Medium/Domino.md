@@ -16,7 +16,8 @@ Description:
 Chain together vulnerabilities in a cascading attack, where every piece you find knocks over the next.
 ```
 
-Room link: [https://tryhackme.com/room/domino](https://tryhackme.com/room/domino)
+Room link: [https://tryhackme.com/room/domino](https://tryhackme.com/room/domino)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

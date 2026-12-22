@@ -16,7 +16,8 @@ Description:
 boot2root machine for FIT and bsides guatemala CTF
 ```
 
-Room link: [https://tryhackme.com/r/room/bsidesgtdav](https://tryhackme.com/r/room/bsidesgtdav)
+Room link: [https://tryhackme.com/r/room/bsidesgtdav](https://tryhackme.com/r/room/bsidesgtdav)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

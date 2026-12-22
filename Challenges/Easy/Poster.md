@@ -16,7 +16,8 @@ Description:
 The sys admin set up a rdbms in a safe way.
 ```
 
-Room link: [https://tryhackme.com/room/poster](https://tryhackme.com/room/poster)
+Room link: [https://tryhackme.com/room/poster](https://tryhackme.com/room/poster)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

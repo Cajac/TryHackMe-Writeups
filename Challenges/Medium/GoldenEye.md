@@ -16,7 +16,8 @@ Description:
 Bond, James Bond. A guided CTF.
 ```
 
-Room link: [https://tryhackme.com/room/goldeneye](https://tryhackme.com/room/goldeneye)
+Room link: [https://tryhackme.com/room/goldeneye](https://tryhackme.com/room/goldeneye)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

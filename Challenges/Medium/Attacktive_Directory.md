@@ -16,7 +16,8 @@ Description:
 99% of Corporate networks run off of AD. But can you exploit a vulnerable Domain Controller?
 ```
 
-Room link: [https://tryhackme.com/room/attacktivedirectory](https://tryhackme.com/room/attacktivedirectory)
+Room link: [https://tryhackme.com/room/attacktivedirectory](https://tryhackme.com/room/attacktivedirectory)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

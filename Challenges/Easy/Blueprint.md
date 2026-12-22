@@ -16,7 +16,8 @@ Description:
 Hack into this Windows machine and escalate your privileges to Administrator.
 ```
 
-Room link: [https://tryhackme.com/r/room/blueprint](https://tryhackme.com/r/room/blueprint)
+Room link: [https://tryhackme.com/r/room/blueprint](https://tryhackme.com/r/room/blueprint)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

@@ -16,7 +16,8 @@ Description:
 Practice bypassing disabled dangerous features that run operating system commands or start processes.
 ```
 
-Room link: [https://tryhackme.com/room/bypassdisablefunctions](https://tryhackme.com/room/bypassdisablefunctions)
+Room link: [https://tryhackme.com/room/bypassdisablefunctions](https://tryhackme.com/room/bypassdisablefunctions)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 

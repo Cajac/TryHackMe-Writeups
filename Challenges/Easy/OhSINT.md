@@ -16,7 +16,8 @@ Description:
 Are you able to use open source intelligence to solve this challenge?
 ```
 
-Room link: [https://tryhackme.com/r/room/ohsint](https://tryhackme.com/r/room/ohsint)
+Room link: [https://tryhackme.com/r/room/ohsint](https://tryhackme.com/r/room/ohsint)  
+Writeup author link: [Cajac](https://tryhackme.com/p/Cajac)
 
 ## Solution
 
