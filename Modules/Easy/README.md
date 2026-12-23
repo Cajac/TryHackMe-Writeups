@@ -56,6 +56,7 @@ Notes:
 
 - [Computer Fundamentals](Computer_Fundamentals.md)
 - [Introduction to Cyber Security](Introduction_to_Cyber_Security.md)
+- [Operating Systems Basics](Operating_Systems_Basics.md)
 - [Start Your Cyber Security Journey](Start_Your_Cyber_Security_Journey.md)
 
 ## Networking
