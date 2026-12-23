@@ -28,6 +28,14 @@ Web link: [https://tryhackme.com/path/outline/presecurity](https://tryhackme.com
 - [Virtualization Basics](../../Walkthroughs/Easy/Virtualization_Basics.md)
 - [Cloud Computing Fundamentals](../../Walkthroughs/Easy/Cloud_Computing_Fundamentals.md)
 
+### Operating Systems Basics
+
+- [Operating Systems: Introduction](../../Walkthroughs/Easy/Operating_Systems_Introduction.md)
+- [Windows Basics](../../Walkthroughs/Easy/Windows_Basics.md)
+- [Linux CLI Basics](../../Walkthroughs/Easy/Linux_CLI_Basics.md)
+- [Windows CLI Basics](../../Walkthroughs/Easy/Windows_CLI_Basics.md)
+- [Operating System Security](../../Walkthroughs/Easy/Operating_System_Security.md)
+
 ### Network Fundamentals
 
 - [What is Networking?](../../Walkthroughs/Info/What_is_Networking.md)
