@@ -3,6 +3,7 @@
 ## Medium Learning Paths
 
 - [Jr Penetration Tester](Medium/Jr_Penetration_Tester.md)
+- [Jr Penetration Tester (Legacy)](Medium/Jr_Penetration_Tester_Legacy.md)
 
 ## Easy Learning Paths
 
