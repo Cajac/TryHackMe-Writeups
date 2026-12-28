@@ -226,9 +226,9 @@ After you finish all the levels, you'll get a flag. Submit that flag for Questio
 
 #### What's the flag you received after completing all levels of the Secret Message Rescue game?
 
-Level 1 - Ceasar cipher (3 step shift) => ATTACK TOMOOROW
-Level 2 - 5 step shift => XJHWJY
-Level 3 - 11 step shift => THE SYSTEM IS AT RISK
+Level 1 - Ceasar cipher (3 step shift) => ATTACK TOMOOROW  
+Level 2 - 5 step shift => XJHWJY  
+Level 3 - 11 step shift => THE SYSTEM IS AT RISK  
 Level 4 - 4 step shift => THIS IS THE FINAL CODE
 
 Answer: `THM{<REDACTED>}`
