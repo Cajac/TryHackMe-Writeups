@@ -36,6 +36,14 @@ Web link: [https://tryhackme.com/path/outline/presecurity](https://tryhackme.com
 - [Windows CLI Basics](../../Walkthroughs/Easy/Windows_CLI_Basics.md)
 - [Operating System Security](../../Walkthroughs/Easy/Operating_System_Security.md)
 
+### Software Basics
+
+- [Data Representation](../../Walkthroughs/Easy/Data_Representation.md)
+- [Data Encoding](../../Walkthroughs/Easy/Data_Encoding.md)
+- [Python: Simple Demo](../../Walkthroughs/Easy/Python_Simple_Demo.md)
+- [JavaScript: Simple Demo](../../Walkthroughs/Easy/JavaScript_Simple_Demo.md)
+- [Database SQL Basics](../../Walkthroughs/Easy/Database_SQL_Basics.md)
+
 ### Network Fundamentals
 
 - [What is Networking?](../../Walkthroughs/Info/What_is_Networking.md)
