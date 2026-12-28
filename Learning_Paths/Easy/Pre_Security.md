@@ -59,14 +59,9 @@ Web link: [https://tryhackme.com/path/outline/presecurity](https://tryhackme.com
 - [How Websites Work](../../Walkthroughs/Easy/How_Websites_Work.md)
 - [Putting it all together](../../Walkthroughs/Easy/Putting_it_all_together.md)
 
-## Linux Fundamentals
+### Attacks and Defenses
 
-- [Linux Fundamentals Part 1](../../Walkthroughs/Info/Linux_Fundamentals_Part_1.md)
-- [Linux Fundamentals Part 2](../../Walkthroughs/Info/Linux_Fundamentals_Part_2.md)
-- [Linux Fundamentals Part 3](../../Walkthroughs/Info/Linux_Fundamentals_Part_3.md)
-
-## Windows Fundamentals
-
-- [Windows Fundamentals Part 1](../../Walkthroughs/Info/Windows_Fundamentals_Part_1.md)
-- [Windows Fundamentals Part 2](../../Walkthroughs/Info/Windows_Fundamentals_Part_2.md)
-- [Windows Fundamentals Part 3](../../Walkthroughs/Info/Windows_Fundamentals_Part_3.md)
+- [The CIA Triad](../../Walkthroughs/Easy/The_CIA_Triad.md)
+- [Cryptography Concepts](../../Walkthroughs/Easy/Cryptography_Concepts.md)
+- [Become a Hacker](../../Walkthroughs/Easy/Become_a_Hacker.md)
+- [Become a Defender](../../Walkthroughs/Easy/Become_a_Defender.md)

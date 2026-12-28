@@ -51,6 +51,7 @@ Notes:
 ## Cryptography
 
 - [Cryptography Basics](Cryptography_Basics.md)
+- [Cryptography Concepts](Cryptography_Concepts.md)
 - [Hashing Basics](Hashing_Basics.md)
 - [John the Ripper: The Basics](John_the_Ripper_The_Basics.md)
 - [Public Key Cryptography Basics](Public_Key_Cryptography_Basics.md)
@@ -69,6 +70,7 @@ Notes:
 ## Defensive Security
 
 - [Advanced ELK Queries](Advanced_ELK_Queries.md)
+- [Become a Defender](Become_a_Defender.md)
 - [Defensive Security Intro](Defensive_Security_Intro.md)
 - [Eviction](Eviction.md)
 - [Firewall Fundamentals](Firewall_Fundamentals.md)
@@ -114,6 +116,7 @@ Notes:
 ## Exploitation
 
 - [Attacking Kerberos](Attacking_Kerberos.md)
+- [Become a Hacker](Become_a_Hacker.md)
 - [Blue](Blue.md)
 - [Buffer Overflows](Buffer_Overflows.md)
 - [Empire](Empire.md)
@@ -145,6 +148,7 @@ Notes:
 - [Search Skills](Search_Skills.md)
 - [Security Principles](Security_Principles.md)
 - [SQL Fundamentals](SQL_Fundamentals.md)
+- [The CIA Triad](The_CIA_Triad.md)
 - [Toolbox: Vim](Toolbox_Vim.md)
 
 ## Linux
