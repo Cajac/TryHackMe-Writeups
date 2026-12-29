@@ -12,4 +12,4 @@
 
 ## Web
 
-- [Web Fundamentals](Web_Fundamentals.md)
+- [Web Fundamentals (Legacy)](Web_Fundamentals_Legacy.md)

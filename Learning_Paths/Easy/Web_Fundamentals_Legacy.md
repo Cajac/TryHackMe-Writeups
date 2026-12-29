@@ -1,4 +1,4 @@
-# Web Fundamentals Learning Path
+# Web Fundamentals (Legacy) Learning Path
 
 ```text
 Type: Learning Path

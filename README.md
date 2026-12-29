@@ -43,7 +43,7 @@ This repository is part of my evolving efforts to [build](https://www.buildingas
   - [Pre Security](Learning_Paths/Easy/Pre_Security.md)
   - [Pre Security (Legacy)](Learning_Paths/Easy/Pre_Security_Legacy.md)
   - [SOC Level 1 (Legacy)](Learning_Paths/Easy/SOC_Level_1_Legacy.md)
-  - [Web Fundamentals](Learning_Paths/Easy/Web_Fundamentals.md)
+  - [Web Fundamentals (Legacy)](Learning_Paths/Easy/Web_Fundamentals_Legacy.md)
 
 ## Modules
 

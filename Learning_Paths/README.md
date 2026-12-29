@@ -11,4 +11,4 @@
 - [Pre Security](Easy/Pre_Security.md)
 - [Pre Security (Legacy)](Easy/Pre_Security_Legacy.md)
 - [SOC Level 1 (Legacy)](Easy/SOC_Level_1_Legacy.md)
-- [Web Fundamentals](Easy/Web_Fundamentals.md)
+- [Web Fundamentals (Legacy)](Easy/Web_Fundamentals_Legacy.md)
