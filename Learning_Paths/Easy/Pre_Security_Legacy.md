@@ -37,13 +37,13 @@ Web link: [https://tryhackme.com/path/outline/presecuritylegacy](https://tryhack
 - [How Websites Work](../../Walkthroughs/Easy/How_Websites_Work.md)
 - [Putting it all together](../../Walkthroughs/Easy/Putting_it_all_together.md)
 
-## Linux Fundamentals
+### Linux Fundamentals
 
 - [Linux Fundamentals Part 1](../../Walkthroughs/Info/Linux_Fundamentals_Part_1.md)
 - [Linux Fundamentals Part 2](../../Walkthroughs/Info/Linux_Fundamentals_Part_2.md)
 - [Linux Fundamentals Part 3](../../Walkthroughs/Info/Linux_Fundamentals_Part_3.md)
 
-## Windows Fundamentals
+### Windows Fundamentals
 
 - [Windows Fundamentals Part 1](../../Walkthroughs/Info/Windows_Fundamentals_Part_1.md)
 - [Windows Fundamentals Part 2](../../Walkthroughs/Info/Windows_Fundamentals_Part_2.md)
