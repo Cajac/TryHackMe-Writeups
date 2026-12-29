@@ -52,6 +52,8 @@ Web link: [https://tryhackme.com/path/outline/jrpenetrationtester](https://tryha
 - [Walking An Application](../../Walkthroughs/Easy/Walking_An_Application.md)
 - [Content Discovery](../../Walkthroughs/Easy/Content_Discovery.md)
 - [Modern Web Stacks](../../Walkthroughs/Easy/Modern_Web_Stacks.md)
+- [Web Server Attacks - I](../../Walkthroughs/Medium/Web_Server_Attacks_I.md)
+- [Web Server Attacks - II](../../Walkthroughs/Medium/Web_Server_Attacks_II.md)
 
 ### Burp Suite
 
