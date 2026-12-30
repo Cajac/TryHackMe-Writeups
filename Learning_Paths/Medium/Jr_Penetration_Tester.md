@@ -62,3 +62,10 @@ Web link: [https://tryhackme.com/path/outline/jrpenetrationtester](https://tryha
 - [Burp Suite: Intruder](../../Walkthroughs/Medium/Burp_Suite_Intruder.md)
 - [Burp Suite: Other Modules](../../Walkthroughs/Easy/Burp_Suite_Other_Modules.md)
 - [Burp Suite: Extensions](../../Walkthroughs/Easy/Burp_Suite_Extensions.md)
+
+### Web Application Vulnerabilities I
+
+- [SQL Injection Introduction](../../Walkthroughs/Easy/SQL_Injection_Introduction.md)
+- [CSRF Introduction](../../Walkthroughs/Easy/CSRF_Introduction.md)
+- [Intro to SSRF](../../Walkthroughs/Easy/Intro_to_SSRF.md)
+- [IDOR](../../Walkthroughs/Easy/IDOR.md)

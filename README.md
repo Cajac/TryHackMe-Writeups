@@ -52,6 +52,7 @@ This repository is part of my evolving efforts to [build](https://www.buildingas
   - [Digital Forensics and Incident Response](Modules/Medium/README.md#digital-forensics-and-incident-response)
   - [Exploitation](Modules/Medium/README.md#exploitation)
   - [Networking](Modules/Medium/README.md#networking)
+  - [Web](Modules/Medium/README.md#web)
 
 - [Easy Modules](Modules/Easy/README.md)
   - [Active Directory](Modules/Easy/README.md#active-directory)

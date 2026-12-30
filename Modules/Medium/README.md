@@ -6,6 +6,7 @@
 - [Digital Forensics and Incident Response](#digital-forensics-and-incident-response)
 - [Exploitation](#exploitation)
 - [Networking](#networking)
+- [Web](#web)
 
 Notes:
 
@@ -29,3 +30,7 @@ Notes:
 
 - [Network Security and Traffic Analysis](Network_Security_and_Traffic_Analysis.md)
 - [Nmap](Nmap.md)
+
+## Web
+
+- [Web Application Vulnerabilities I](Web_Application_Vulnerabilities_I.md)

@@ -5,6 +5,7 @@
   - [Digital Forensics and Incident Response](Medium/README.md#digital-forensics-and-incident-response)
   - [Exploitation](Medium/README.md#exploitation)
   - [Networking](Medium/README.md#networking)
+  - [Web](Medium/README.md#web)
 
 - [Easy Modules](Easy/README.md)
   - [Active Directory](Easy/README.md#active-directory)
