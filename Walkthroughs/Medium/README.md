@@ -71,6 +71,7 @@ Notes:
 ## Networking
 
 - [Brim](Brim.md)
+- [Network Device Hardening](Network_Device_Hardening.md)
 - [Nmap Advanced Port Scans](Nmap_Advanced_Port_Scans.md)
 - [Nmap Live Host Discovery](Nmap_Live_Host_Discovery.md)
 - [Nmap Post Port Scans](Nmap_Post_Port_Scans.md)
