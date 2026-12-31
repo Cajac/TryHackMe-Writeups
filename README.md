@@ -20,6 +20,7 @@ This repository is part of my evolving efforts to [build](https://www.buildingas
   - [Exploitation](Challenges/Medium/README.md#exploitation)
   - [Full Pwn](Challenges/Medium/README.md#full-pwn)
   - [Miscellaneous](Challenges/Medium/README.md#miscellaneous)
+  - [Web](Challenges/Medium/README.md#web)
 
 - [Easy Challenges](Challenges/Easy/README.md)
   - [Cryptography](Challenges/Easy/README.md#cryptography)

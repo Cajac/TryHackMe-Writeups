@@ -6,6 +6,7 @@
   - [Exploitation](Medium/README.md#exploitation)
   - [Full Pwn](Medium/README.md#full-pwn)
   - [Miscellaneous](Medium/README.md#miscellaneous)
+  - [Web](Medium/README.md#web)
 
 - [Easy Challenges](Easy/README.md)
   - [Cryptography](Easy/README.md##cryptography)

@@ -21,5 +21,7 @@ Web link: [https://tryhackme.com/module/web-application-vulnerabilities-i](https
 
 - [SQL Injection Introduction](../../Walkthroughs/Easy/SQL_Injection_Introduction.md)
 - [CSRF Introduction](../../Walkthroughs/Easy/CSRF_Introduction.md)
+- [XSS Introduction](../../Walkthroughs/Medium/XSS_Introduction.md)
 - [Intro to SSRF](../../Walkthroughs/Easy/Intro_to_SSRF.md)
 - [IDOR](../../Walkthroughs/Easy/IDOR.md)
+- [Recruit](../../Challenges/Medium/Recruit.md)

@@ -7,6 +7,7 @@
 - [Exploitation](#exploitation)
 - [Full Pwn](#full-pwn)
 - [Miscellaneous](#miscellaneous)
+- [Web](#web)
 
 Notes:
 
@@ -47,3 +48,7 @@ Notes:
 ## Miscellaneous
 
 - [Friday Overtime](Friday_Overtime.md)
+
+## Web
+
+- [Recruit](Recruit.md)
